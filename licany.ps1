@@ -52,7 +52,7 @@ $Core = {
     $SvcRoot   = 'HKLM:\SYSTEM\CurrentControlSet\Services'
     $WU        = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     $AU        = "$WU\AU"
-    $TweakBlob = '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'
+    $TweakBlob = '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'
 
     $WuUx      = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'
 
@@ -1803,19 +1803,25 @@ public static class LicanyLat {
     }
 }
 "@
-    # Ölçüm süreci: çekirdekler iki gruba ayrılır, 2'şer saniyelik 10 turda sırayla ölçülür (bir grup ölçülürken diğeri Windows'a kalır)
+    # Ölçüm süreci: aynı anda en fazla işlemcinin sekizde biri ölçülür (çok çekirdeği birden meşgul etmek
+    # Windows'u kalan çekirdeklere sıkıştırır ve sonucu ölçümün kendisi yükseltir). Gruplar toplam ~20 sn'de sırayla ölçülür.
     $LatChild = @'
 $ErrorActionPreference = 'Stop'
 Add-Type -TypeDefinition ([Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('__SRC__')))
 $n = [Environment]::ProcessorCount
-$groups = if ($n -ge 2) { @(@(0..($n - 1) | Where-Object { $_ % 2 -eq 0 }), @(0..($n - 1) | Where-Object { $_ % 2 -eq 1 })) } else { @(, @(0)) }
+# Gerçek zamanlı öncelik (program yönetici olarak çalıştığı için izinli): ölçüm iş parçacığını sadece donanım kesmeleri
+# ve sürücüler (ISR/DPC) bölebilir. Normal öncelikte açık pencereler ve animasyonlar da sıraya girer, sonuç yanlış yükselir.
+# Aynı anda en fazla çekirdeklerin sekizde biri kullanıldığı için sistem donmaz; 4 çekirdekten az işlemcide denenmez.
+if ($n -ge 4) { try { [Diagnostics.Process]::GetCurrentProcess().PriorityClass = 'RealTime' } catch { } }
+$gc =[Math]::Min(8, $n); $groups = @(0..($gc - 1) | ForEach-Object { $s = $_; , [int[]]@(0..($n - 1) | Where-Object { $_ % $gc -eq $s }) })
+$rc = $gc * [Math]::Ceiling(10 / $gc); $len = [int](20000 / $rc)
 $agg = @{}; foreach ($c in 0..($n - 1)) { $agg[$c] = New-Object double[] 8 }
-for ($i = 0; $i -lt 10; $i++) {
-    $g = [int[]]@($groups[$i % $groups.Count])
-    $res = [LicanyLat]::Run($g, 2000)
+for ($i = 0; $i -lt $rc; $i++) {
+    $g = [int[]]@($groups[$i % $gc])
+    $res = [LicanyLat]::Run($g, $len)
     $rm = 0
     for ($k = 0; $k -lt $g.Count; $k++) { $a = $agg[$g[$k]]; $x = $res[$k]; $a[0] = [Math]::Max($a[0], $x[0]); $rm = [Math]::Max($rm, $x[0]); for ($j = 1; $j -lt 8; $j++) { $a[$j] += $x[$j] } }
-    [Console]::Out.WriteLine("P $($i + 1) " + [int]$rm); [Console]::Out.Flush()
+    [Console]::Out.WriteLine("P $($i + 1) $rc " + [int]$rm); [Console]::Out.Flush()
 }
 $inv = [Globalization.CultureInfo]::InvariantCulture
 [Console]::Out.WriteLine('R ' + ((0..($n - 1) | ForEach-Object { ($agg[$_] | ForEach-Object { $_.ToString($inv) }) -join ',' }) -join ';'))
@@ -2052,7 +2058,7 @@ public class LicanyMouse : NativeWindow {
             $errTask = $p.StandardError.ReadToEndAsync()
             $raw = $null; $rounds = New-Object Collections.ArrayList
             while ($null -ne ($line = $p.StandardOutput.ReadLine())) {
-                if ($line -match '^P (\d+) (\d+)') { [void]$rounds.Add([int]$Matches[2]); Send-Ui 'latp' ([int]$Matches[1] / 10) }
+                if ($line -match '^P (\d+) (\d+) (\d+)') { [void]$rounds.Add([int]$Matches[3]); Send-Ui 'latp' ([int]$Matches[1] / [int]$Matches[2]) }
                 elseif ($line -like 'R *') { $raw = $line.Substring(2) }
             }
             $p.WaitForExit()
@@ -2069,7 +2075,7 @@ public class LicanyMouse : NativeWindow {
             $sorted = @($rounds | Sort-Object)
             $typ = if ($sorted.Count) { $sorted[[int][Math]::Floor(($sorted.Count - 1) / 2)] } else { [int]$max }
             $r = [ordered]@{
-                Typ = [int]$typ; Max = [int][Math]::Round($max); Spk = [Math]::Round($c100 / ($time / 60e6), 1); Load = [Math]::Round(100 * $stall / $time, 3)
+                V = 3; Typ = [int]$typ; Max = [int][Math]::Round($max); Spk = [Math]::Round($c100 / ($time / 60e6), 1); Load = [Math]::Round(100 * $stall / $time, 3)
                 Cores = @(0..($n - 1) | ForEach-Object { [int][Math]::Round($agg[$_][0]) })
                 At = (Get-Date).ToString('dd.MM.yyyy HH:mm'); Profile = $state.Profile
             }
@@ -4098,7 +4104,7 @@ function Get-LatLook([double]$Us) {
     if ($Us -le 250) { return @('#B8F23A', 'Mükemmel', 'Sürücüler işlemciyi neredeyse hiç bekletmiyor; giriş gecikmesi en düşük seviyede.') }
     if ($Us -le 500) { return @('#B8F23A', 'İyi', 'Oyun ve ses için sorunsuz seviye; fare ve klavye bekletilmeden işleniyor.') }
     if ($Us -le 1000) { return @('#F2B33A', 'Orta', 'Ara sıra kısa bekletmeler var; anlık takılma hissi yapabilir. Sürücüleri güncel tutmak genelde düşürür.') }
-    return @('#F2605A', 'Yüksek', 'Bir sürücü işlemciyi uzun süre bekletiyor; ses çıtırtısı ve mikro takılma yapabilir. En sık sebep ağ/Wi-Fi, ses veya chipset sürücüsüdür.')
+    return @('#F2605A', 'Yüksek', 'İşlemci ara sıra uzun süre bekletiliyor; ses çıtırtısı ve mikro takılma yapabilir. En sık sebep ağ/Wi-Fi, ses, chipset sürücüsü ya da arka planda çalışan bir programdır. Testi tekrarla; tek sonuç yanıltabilir.')
 }
 
 function Show-Latency($d) {
@@ -4107,12 +4113,13 @@ function Show-Latency($d) {
     $sync.TxtLatUnit.Visibility = 'Visible'
     $off = [Windows.Shapes.Shape]::StrokeDashOffsetProperty
     $cur = if ($d.After) { $d.After } else { $d.Before }
-    $prev = if ($d.After -and $d.Before) { $d.Before } else { $null }
+    # Eski yöntemle (çok çekirdek aynı anda) alınmış ölçümler yenisiyle karşılaştırılmaz
+    $prev = if ($d.After -and $d.Before -and $d.Before.V -eq $cur.V) { $d.Before } else { $null }
     $hint = @{ max = 'Tek seferde en uzun bekletme'; spk = 'Hissedilebilir bekletme sıklığı'; load = 'İşlemcinin elinden alınan süre' }
     if (-not $cur) {
         Stop-Anim $sync.LatRing $off; $sync.LatRing.StrokeDashOffset = 37.7
         $sync.TxtLatBig.Text = '—'; $sync.TxtLatTitle.Text = 'Henüz test edilmedi'
-        $sync.TxtLatSub.Text = 'Test 20 saniye sürer. İlk testi optimizasyondan önce yaparsan, sonraki test bununla karşılaştırılır.'
+        $sync.TxtLatSub.Text = 'Test 20 saniye sürer. İlk testi optimizasyondan önce yaparsan, sonraki test bununla karşılaştırılır. Sonuç donanıma ve takılı cihazlara göre değişir; anlamlı karşılaştırma aynı bilgisayarda önce/sonra yapılır.'
         foreach ($k in $sync.LatTileMap.Keys) { $sync.LatTileMap[$k][0].Text = '—'; $sync.LatTileMap[$k][1].Text = ''; $sync.LatTileMap[$k][2].Text = $hint[$k] }
         return
     }
@@ -4130,9 +4137,10 @@ function Show-Latency($d) {
     if ($prev) {
         $pt = & $typOf $prev; $ch = if ($pt -gt 0) { ($typ - $pt) / $pt } else { 0 }
         $sub += "  ·  Önce $('{0:N0}' -f $pt) µs"
-        if ($ch -le -0.05) { $sub += " (%$([int][Math]::Round(-$ch * 100)) daha düşük)" } elseif ($ch -ge 0.05) { $sub += " (%$([int][Math]::Round($ch * 100)) daha yüksek)" }
+        if ($ch -le -0.1) { $sub += " (%$([int][Math]::Round(-$ch * 100)) daha düşük)" } elseif ($ch -ge 0.1) { $sub += " (%$([int][Math]::Round($ch * 100)) daha yüksek)" }
     }
     elseif (-not $d.After) { $sub += '  ·  Optimizasyondan sonra tekrar test et, fark burada görünür.' }
+    elseif ($d.Before) { $sub += '  ·  Önceki ölçüm eski test sürümüyle yapılmış; karşılaştırma için optimizasyonsuz ölçüm yok.' }
     else { $sub += '  ·  Karşılaştırma için optimizasyonsuz ölçüm yok.' }
     $sync.TxtLatSub.Text = $sub
 
@@ -4146,9 +4154,9 @@ function Show-Latency($d) {
             $p = [double]$prev.($prop[$k])
             $pt = (& $fmt[$k] $p) + $unit[$k]
             $ch = if ($p -gt 0) { ($v - $p) / $p } elseif ($v -gt 0) { 1 } else { 0 }
-            if ($ch -le -0.05) { $t[2].Text = "Önce $pt  ·  %$([int][Math]::Round(-$ch * 100)) daha düşük"; $t[2].Foreground = New-Brush '#B8F23A' }
-            elseif ($ch -ge 0.05) { $t[2].Text = "Önce $pt  ·  %$([int][Math]::Round($ch * 100)) daha yüksek"; $t[2].Foreground = New-Brush '#F2B33A' }
-            else { $t[2].Text = "Önce $pt  ·  aynı"; $t[2].Foreground = New-Brush '#7D838F' }
+            if ($ch -le -0.1) { $t[2].Text = "Önce $pt  ·  %$([int][Math]::Round(-$ch * 100)) daha düşük"; $t[2].Foreground = New-Brush '#B8F23A' }
+            elseif ($ch -ge 0.1) { $t[2].Text = "Önce $pt  ·  %$([int][Math]::Round($ch * 100)) daha yüksek"; $t[2].Foreground = New-Brush '#F2B33A' }
+            else { $t[2].Text = "Önce $pt  ·  ölçüm payı içinde, aynı"; $t[2].Foreground = New-Brush '#7D838F' }
         } else { $t[2].Text = $hint[$k]; $t[2].Foreground = New-Brush '#6E7480' }
     }
 
@@ -4194,7 +4202,7 @@ $sync.BtnLatRun.Add_Click({
     $sync.TxtLatBig.Text = '%0'; $sync.TxtLatUnit.Visibility = 'Collapsed'
     $sync.LatRing.Stroke = New-Brush '#B8F23A'
     Stop-Anim $sync.LatRing ([Windows.Shapes.Shape]::StrokeDashOffsetProperty); $sync.LatRing.StrokeDashOffset = 37.7
-    $sync.LatSpin.Visibility = 'Visible'; Start-Anim $sync.LatSpinRot $FxP.Angle 360 1400 0 -Forever
+    # Dönen animasyon yok: ölçüm sırasında ekranı gereksiz yere yeniden çizdirmesin (ilerleme halkası yeter)
     Start-Work { Invoke-LatencyTest }
 })
 $sync.BtnLatDrivers.Add_Click({ $sync.NavDrivers.IsChecked = $true })
