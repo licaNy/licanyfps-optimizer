@@ -52,7 +52,7 @@ $Core = {
     $SvcRoot   = 'HKLM:\SYSTEM\CurrentControlSet\Services'
     $WU        = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     $AU        = "$WU\AU"
-    $TweakBlob = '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'
+    $TweakBlob = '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'
 
     $WuUx      = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'
 
@@ -1819,9 +1819,9 @@ $agg = @{}; foreach ($c in 0..($n - 1)) { $agg[$c] = New-Object double[] 8 }
 for ($i = 0; $i -lt $rc; $i++) {
     $g = [int[]]@($groups[$i % $gc])
     $res = [LicanyLat]::Run($g, $len)
-    $rm = 0
-    for ($k = 0; $k -lt $g.Count; $k++) { $a = $agg[$g[$k]]; $x = $res[$k]; $a[0] = [Math]::Max($a[0], $x[0]); $rm = [Math]::Max($rm, $x[0]); for ($j = 1; $j -lt 8; $j++) { $a[$j] += $x[$j] } }
-    [Console]::Out.WriteLine("P $($i + 1) $rc " + [int]$rm); [Console]::Out.Flush()
+    $pc = @()
+    for ($k = 0; $k -lt $g.Count; $k++) { $a = $agg[$g[$k]]; $x = $res[$k]; $a[0] = [Math]::Max($a[0], $x[0]); $pc += "$($g[$k]):$([int]$x[0])"; for ($j = 1; $j -lt 8; $j++) { $a[$j] += $x[$j] } }
+    [Console]::Out.WriteLine("P $($i + 1) $rc " + ($pc -join ',')); [Console]::Out.Flush()
 }
 $inv = [Globalization.CultureInfo]::InvariantCulture
 [Console]::Out.WriteLine('R ' + ((0..($n - 1) | ForEach-Object { ($agg[$_] | ForEach-Object { $_.ToString($inv) }) -join ',' }) -join ';'))
@@ -2056,9 +2056,12 @@ public class LicanyMouse : NativeWindow {
             $psi.UseShellExecute = $false; $psi.RedirectStandardOutput = $true; $psi.RedirectStandardError = $true; $psi.CreateNoWindow = $true
             $p = [Diagnostics.Process]::Start($psi)
             $errTask = $p.StandardError.ReadToEndAsync()
-            $raw = $null; $rounds = New-Object Collections.ArrayList
+            $raw = $null; $rounds = @{}
             while ($null -ne ($line = $p.StandardOutput.ReadLine())) {
-                if ($line -match '^P (\d+) (\d+) (\d+)') { [void]$rounds.Add([int]$Matches[3]); Send-Ui 'latp' ([int]$Matches[1] / [int]$Matches[2]) }
+                if ($line -match '^P (\d+) (\d+) (\S+)') {
+                    foreach ($e in $Matches[3] -split ',') { $c, $v = $e -split ':'; if (-not $rounds[$c]) { $rounds[$c] = New-Object Collections.ArrayList }; [void]$rounds[$c].Add([int]$v) }
+                    Send-Ui 'latp' ([int]$Matches[1] / [int]$Matches[2])
+                }
                 elseif ($line -like 'R *') { $raw = $line.Substring(2) }
             }
             $p.WaitForExit()
@@ -2071,11 +2074,13 @@ public class LicanyMouse : NativeWindow {
             foreach ($a in $agg) { $max = [Math]::Max($max, $a[0]); $c100 += $a[2]; $stall += $a[6]; $time += $a[7] }
             $time = [Math]::Max(1, $time)
             $state = Read-State
-            # Tipik en yüksek: 2 sn'lik turların en yükseklerinin ortancası (tek bir anlık sıçrama sonucu belirlemesin)
-            $sorted = @($rounds | Sort-Object)
-            $typ = if ($sorted.Count) { $sorted[[int][Math]::Floor(($sorted.Count - 1) / 2)] } else { [int]$max }
+            # Tipik en yüksek: her çekirdekte turların en yükseklerinin ortancası (tek seferlik sıçrama sayılmaz, tekrar eden sayılır),
+            # sonuç en kötü çekirdeğinki. Sürücü gecikmesi birkaç çekirdekte toplandığı için sakin çekirdekler sonucu gizlemesin.
+            $typ = 0
+            foreach ($list in $rounds.Values) { $s = @($list | Sort-Object); $typ = [Math]::Max($typ, $s[[int][Math]::Floor(($s.Count - 1) / 2)]) }
+            if (-not $rounds.Count) { $typ = [int]$max }
             $r = [ordered]@{
-                V = 3; Typ = [int]$typ; Max = [int][Math]::Round($max); Spk = [Math]::Round($c100 / ($time / 60e6), 1); Load = [Math]::Round(100 * $stall / $time, 3)
+                V = 4; Typ = [int]$typ; Max = [int][Math]::Round($max); Spk = [Math]::Round($c100 / ($time / 60e6), 1); Load = [Math]::Round(100 * $stall / $time, 3)
                 Cores = @(0..($n - 1) | ForEach-Object { [int][Math]::Round($agg[$_][0]) })
                 At = (Get-Date).ToString('dd.MM.yyyy HH:mm'); Profile = $state.Profile
             }
