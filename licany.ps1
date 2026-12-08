@@ -52,7 +52,7 @@ $Core = {
     $SvcRoot   = 'HKLM:\SYSTEM\CurrentControlSet\Services'
     $WU        = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     $AU        = "$WU\AU"
-    $TweakBlob = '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'
+    $TweakBlob = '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'
 
     $WuUx      = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'
 
@@ -2460,18 +2460,27 @@ $sync.CoreText = $Core.ToString()
                         <RadioButton x:Name="NavSystem" Style="{StaticResource Nav}" Tag="&#xE770;" Content="Sistem"/>
                     </StackPanel>
 
-                    <!-- Reklam gibi durmasın: sadece küçük, sönük bir site bağlantısı -->
-                    <Button x:Name="BtnSite" Grid.Row="2" Cursor="Hand" HorizontalAlignment="Left" Margin="10,0,0,0" ToolTip="licanyfps.com">
+                    <!-- Site kartı: sade, reklam gibi bağırmayan küçük bir yönlendirme -->
+                    <Button x:Name="BtnSite" Grid.Row="2" Cursor="Hand" HorizontalAlignment="Stretch" Margin="0,0,0,0" ToolTip="licanyfps.com">
                         <Button.Template>
                             <ControlTemplate TargetType="Button">
-                                <StackPanel Orientation="Horizontal" Background="Transparent">
-                                    <TextBlock x:Name="I" Text="&#xE774;" FontFamily="{StaticResource Icons}" FontSize="12" Foreground="#4F555F" VerticalAlignment="Center" Margin="0,0,7,0"/>
-                                    <TextBlock x:Name="T" Text="licanyfps.com" FontSize="12" Foreground="#4F555F" VerticalAlignment="Center"/>
-                                </StackPanel>
+                                <Border x:Name="Bd" Background="#0F1113" BorderBrush="#1A1D22" BorderThickness="1" CornerRadius="10" Padding="12,10">
+                                    <StackPanel>
+                                        <TextBlock Text="Daha fazla optimizasyon ve kişiye özel çözümler için" FontSize="11" Foreground="#6E7480" TextWrapping="Wrap" LineHeight="15"/>
+                                        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                                            <TextBlock x:Name="I" Text="&#xE774;" FontFamily="{StaticResource Icons}" FontSize="12" Foreground="#8FBF2E" VerticalAlignment="Center" Margin="0,0,7,0"/>
+                                            <TextBlock x:Name="T" Text="licanyfps.com" FontSize="12" FontWeight="SemiBold" Foreground="#8FBF2E" VerticalAlignment="Center"/>
+                                            <TextBlock x:Name="A" Text="&#xE76C;" FontFamily="{StaticResource Icons}" FontSize="9" Foreground="#8FBF2E" VerticalAlignment="Center" Margin="6,1,0,0"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
                                 <ControlTemplate.Triggers>
                                     <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="Bd" Property="BorderBrush" Value="#2E3A1A"/>
+                                        <Setter TargetName="Bd" Property="Background" Value="#12160E"/>
                                         <Setter TargetName="I" Property="Foreground" Value="#B8F23A"/>
                                         <Setter TargetName="T" Property="Foreground" Value="#B8F23A"/>
+                                        <Setter TargetName="A" Property="Foreground" Value="#B8F23A"/>
                                     </Trigger>
                                 </ControlTemplate.Triggers>
                             </ControlTemplate>
