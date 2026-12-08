@@ -32,6 +32,28 @@ Her açılışta en son sürüm otomatik gelir, ayrıca güncellemen gerekmez.
 | 🧹 **Araçlar** | Geçici dosya, shader önbelleği ve DNS temizliği, sistem onarımı. |
 | 🔄 **Windows Update** | Kapalı, sadece güvenlik ya da varsayılan; istediğin gibi. |
 
+## 🔍 Oyun modu neleri değiştirir?
+
+Ayar paketi şifreli gömülüdür, değerleri paylaşılmaz. Ama neye dokunduğu açıktır:
+
+| Alan | Ne yapılır |
+|---|---|
+| **Arka plan servisleri** | Oyun oynarken gereksiz olan Windows servisleri kapanır (yazıcı, tarayıcı, dosya paylaşımı, arama dizini, konum, telemetri gibi). |
+| **İşlemci zamanlaması** | Windows'un ön plandaki oyuna öncelik vermesi, multimedya ve oyun profilleri, güç kısıtlamasının kapatılması. |
+| **Ekran kartı ve DirectX** | GPU zamanlaması, DirectX kare gecikmesi, çoklu düzlem kaplaması (MPO). NVIDIA sürücü gecikme ayarları sadece NVIDIA kartlarda uygulanır. |
+| **Ağ** | Ağ kartı başına TCP gecikme ayarları. |
+| **Kesmeler (MSI modu)** | Ekran kartı, ağ kartı ve USB denetleyicilerinde, cihaz destekliyorsa MSI modu ve yüksek kesme önceliği. Depolama denetleyicilerine dokunulmaz. |
+| **Açılış ayarları** | Windows zamanlayıcı ayarları. BitLocker açıksa atlanır; dizüstünde pil ömrünü etkileyen ayar uygulanmaz. |
+| **Telemetri ve öneriler** | Veri toplama, reklam ve öneriler kapanır. |
+| **Game Bar / Game DVR** | Arka planda sürekli yapılan oyun kaydı kapanır. |
+| **Masaüstü** | Görsel efektler performansa ayarlanır (yazı tipi düzeltme ve küçük resimler açık kalır), klasik sağ tık menüsü açılır. |
+| **OneDrive** | Kaldırılır. Dosyaların silinmez, buluttakiler onedrive.com'da durur. |
+| **Windows Update** | Senin seçimine göre: kapalı, sadece güvenlik ya da varsayılan. |
+
+**Dokunulmayanlar:** Windows Defender, çekirdek yalıtımı, Microsoft Edge, BIOS, güç planı. Ses ve internet bağlantısı çalışmaya devam eder.
+
+Yapılan her değişikliğin eski değeri `C:\ProgramData\LicanyFPS\state.json` dosyasına yedeklenir. "Tümünü geri al" bu yedekten birebir geri yükler (OneDrive hariç; isteyen Microsoft Store'dan yeniden kurar).
+
 ## 🛡️ Güvenli mi?
 
 - Değişiklik yapmadan önce **geri yükleme noktası** oluşturur.
