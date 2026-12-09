@@ -52,7 +52,7 @@ $Core = {
     $SvcRoot   = 'HKLM:\SYSTEM\CurrentControlSet\Services'
     $WU        = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     $AU        = "$WU\AU"
-    $TweakBlob = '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'
+    $TweakBlob = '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'
 
     $WuUx      = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'
 
@@ -1357,20 +1357,131 @@ public static class LicanyNv {
         Send-Ui 'gpu' @{ Name = $name; Sub = $subText; HideNv = [bool]($g.V -and $g.V -ne 'NVIDIA'); Apps = $apps }
     }
 
-    # Ekran kartı sekmesi açıkken sıcaklık, kullanım, saat hızı, bellek, güç ve fanı 1,5 sn'de bir günceller (NVIDIA: nvidia-smi)
+    # AMD / Intel (ve nvidia-smi olmayan) kartlar: Windows'un ekran kartı arayüzü (D3DKMT) + GPU performans sayaçları.
+    # Görev Yöneticisi'nin kullandığı kaynak; değerleri sürücü verir, markadan bağımsızdır.
+    $GpuSource = @'
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Runtime.InteropServices;
+public class LicanyGpu {
+    [StructLayout(LayoutKind.Sequential)] struct AdapterInfo { public uint hAdapter; public uint LuidLow; public int LuidHigh; public uint NumOfSources; public int Precise; }
+    [StructLayout(LayoutKind.Sequential)] struct EnumAdapters2 { public uint NumAdapters; public IntPtr pAdapters; }
+    [StructLayout(LayoutKind.Sequential)] struct QueryAdapterInfo { public uint hAdapter; public int Type; public IntPtr pPrivateDriverData; public uint PrivateDriverDataSize; }
+    [StructLayout(LayoutKind.Sequential)] struct SegmentSize { public ulong Dedicated; public ulong DedicatedSystem; public ulong SharedSystem; }
+    [StructLayout(LayoutKind.Sequential)] struct AdapterPerf { public uint PhysicalAdapterIndex; public ulong MemoryFrequency; public ulong MaxMemoryFrequency; public ulong MaxMemoryFrequencyOC; public ulong MemoryBandwidth; public ulong PCIEBandwidth; public uint FanRPM; public uint Power; public uint Temperature; public byte PowerStateOverride; }
+    [StructLayout(LayoutKind.Sequential)] struct NodePerf { public uint NodeOrdinal; public uint PhysicalAdapterIndex; public ulong Frequency; public ulong MaxFrequency; public ulong MaxFrequencyOC; public uint Voltage; public uint VoltageMax; public uint VoltageMaxOC; public ulong MaxTransitionLatency; }
+    [DllImport("gdi32.dll")] static extern int D3DKMTEnumAdapters2(ref EnumAdapters2 e);
+    [DllImport("gdi32.dll")] static extern int D3DKMTQueryAdapterInfo(ref QueryAdapterInfo q);
+    uint h; string luid = "";
+    public ulong VramTotal;
+    public bool Ok { get { return h != 0; } }
+    Dictionary<string, CounterSample> prev = new Dictionary<string, CounterSample>();
+    PerformanceCounterCategory engines, memory;
+    int Query<T>(int type, ref T data) where T : struct {
+        int size = Marshal.SizeOf(typeof(T));
+        IntPtr p = Marshal.AllocHGlobal(size);
+        try {
+            Marshal.StructureToPtr(data, p, false);
+            QueryAdapterInfo q = new QueryAdapterInfo { hAdapter = h, Type = type, pPrivateDriverData = p, PrivateDriverDataSize = (uint)size };
+            int r = D3DKMTQueryAdapterInfo(ref q);
+            if (r == 0) data = (T)Marshal.PtrToStructure(p, typeof(T));
+            return r;
+        } finally { Marshal.FreeHGlobal(p); }
+    }
+    // En çok ayrılmış belleğe sahip kart seçilir (yerleşik/yazılım ekran kartları atlanır)
+    public LicanyGpu() {
+        EnumAdapters2 e = new EnumAdapters2();
+        if (D3DKMTEnumAdapters2(ref e) != 0 || e.NumAdapters == 0) return;
+        int sz = Marshal.SizeOf(typeof(AdapterInfo));
+        e.pAdapters = Marshal.AllocHGlobal(sz * (int)e.NumAdapters);
+        try {
+            if (D3DKMTEnumAdapters2(ref e) != 0) return;
+            for (int i = 0; i < e.NumAdapters; i++) {
+                AdapterInfo a = (AdapterInfo)Marshal.PtrToStructure(new IntPtr(e.pAdapters.ToInt64() + i * sz), typeof(AdapterInfo));
+                uint keep = h; h = a.hAdapter;
+                SegmentSize s = new SegmentSize();
+                if (Query(3, ref s) == 0 && s.Dedicated > VramTotal) { VramTotal = s.Dedicated; luid = string.Format("luid_0x{0:X8}_0x{1:X8}", a.LuidHigh, a.LuidLow); keep = a.hAdapter; }
+                h = keep;
+            }
+        } finally { Marshal.FreeHGlobal(e.pAdapters); }
+        try { engines = new PerformanceCounterCategory("GPU Engine"); memory = new PerformanceCounterCategory("GPU Adapter Memory"); } catch { }
+    }
+    // Sıcaklık °C, fan RPM, güç (TDP'nin binde kaçı), çekirdek MHz, en yüksek MHz, kullanım %, kullanılan VRAM bayt (okunamayan: -1)
+    public double[] Read() {
+        double[] r = new double[] { -1, -1, -1, -1, -1, -1, -1 };
+        if (h == 0) return r;
+        AdapterPerf ap = new AdapterPerf();
+        if (Query(62, ref ap) == 0) { if (ap.Temperature > 0) r[0] = ap.Temperature / 10.0; r[1] = ap.FanRPM; if (ap.Power > 0) r[2] = ap.Power; }
+        NodePerf np = new NodePerf();
+        if (Query(63, ref np) == 0 && np.Frequency > 0) { r[3] = np.Frequency / 1e6; if (np.MaxFrequency > 0) r[4] = np.MaxFrequency / 1e6; }
+        try {
+            if (engines != null) {
+                InstanceDataCollection col = engines.ReadCategory()["utilization percentage"];
+                Dictionary<string, CounterSample> now = new Dictionary<string, CounterSample>();
+                double sum = 0; bool any = false;
+                foreach (InstanceData d in col.Values) {
+                    if (d.InstanceName.IndexOf(luid, StringComparison.OrdinalIgnoreCase) < 0 || !d.InstanceName.EndsWith("engtype_3D", StringComparison.OrdinalIgnoreCase)) continue;
+                    now[d.InstanceName] = d.Sample;
+                    CounterSample old;
+                    if (prev.TryGetValue(d.InstanceName, out old)) { sum += CounterSample.Calculate(old, d.Sample); any = true; }
+                }
+                prev = now;
+                if (any) r[5] = Math.Min(100, sum);
+            }
+            if (memory != null) {
+                InstanceDataCollection mem = memory.ReadCategory()["dedicated usage"];
+                foreach (InstanceData d in mem.Values) if (d.InstanceName.StartsWith(luid, StringComparison.OrdinalIgnoreCase)) r[6] = d.RawValue;
+            }
+        } catch { }
+        return r;
+    }
+}
+'@
+
+    function Watch-GpuGeneric {
+        $g = Get-GpuList | Select-Object -First 1
+        $na = if ($g.V -eq 'NVIDIA') { 'Canlı izleme için NVIDIA sürücüsünü güncelle.' }
+              else { "Bu ekran kartının sürücüsü canlı bilgi vermiyor. Sürücünü güncelle ya da MSI Afterburner / HWiNFO kullan." }
+        try {
+            if (-not ('LicanyGpu' -as [type])) { Add-Type -TypeDefinition $GpuSource -ReferencedAssemblies System -ErrorAction Stop }
+            $k = New-Object LicanyGpu
+        } catch { Write-Log "Canlı izleme (genel): $($_.Exception.Message)"; Send-Ui 'live-na' $na; return }
+        if (-not $k.Ok) { Send-Ui 'live-na' $na; return }
+        $none = @('—', 'okunamıyor', 0, '#B8F23A')
+        $first = $true
+        while ($sync.GpuLive) {
+            $v = $k.Read()
+            # Sürücü hiçbir değer vermiyorsa (eski sürücü / sanal kart) boş kutular yerine açıklama göster
+            if ($first -and $v[0] -lt 0 -and $v[2] -lt 0 -and $v[6] -lt 0) { Send-Ui 'live-na' $na; return }
+            $first = $false
+            $t = @{}
+            $t.temp = if ($v[0] -ge 0) {
+                @(('{0:N0}°C' -f $v[0]), $(if ($v[0] -lt 70) { 'Normal' } elseif ($v[0] -lt 85) { 'Sıcak, ama güvenli' } else { 'Çok sıcak!' }),
+                  [Math]::Min(100, $v[0]), $(if ($v[0] -lt 70) { '#B8F23A' } elseif ($v[0] -lt 85) { '#F2B33A' } else { '#F2605A' }))
+            } else { $none }
+            $t.use = if ($v[5] -ge 0) { @(('%{0:N0}' -f $v[5]), $(if ($v[5] -ge 90) { 'Tam yük' } elseif ($v[5] -ge 30) { 'Çalışıyor' } else { 'Boşta' }), $v[5], '#B8F23A') }
+                     else { @('—', 'ölçülüyor...', 0, '#B8F23A') }
+            $t.clock = if ($v[3] -gt 0) { @(('{0:N0} MHz' -f $v[3]), $(if ($v[4] -gt 0) { 'en fazla {0:N0} MHz' -f $v[4] } else { ' ' }), $(if ($v[4] -gt 0) { 100 * $v[3] / $v[4] } else { 0 }), '#B8F23A') }
+                       else { @('—', 'sürücü bildirmiyor', 0, '#B8F23A') }
+            $t.vram = if ($v[6] -ge 0 -and $k.VramTotal) { @(('{0:N1} GB' -f ($v[6] / 1GB)), ('toplam {0:N0} GB' -f ($k.VramTotal / 1GB)), (100 * $v[6] / $k.VramTotal), '#7CC4FF') }
+                      else { @('—', 'okunamıyor', 0, '#7CC4FF') }
+            $t.power = if ($v[2] -gt 0) { @(('%{0:N0}' -f ($v[2] / 10)), 'güç sınırına göre', ($v[2] / 10), '#F2B33A') } else { @('—', 'sürücü bildirmiyor', 0, '#F2B33A') }
+            $t.fan = if ($v[1] -gt 0) { @(('{0:N0} RPM' -f $v[1]), 'Dönüyor', [Math]::Min(100, $v[1] / 30), '#B8F23A') }
+                     elseif ($v[1] -eq 0 -and $v[0] -ge 0) { @('0 RPM', 'Duruyor (sessiz mod)', 0, '#B8F23A') } else { $none }
+            Send-Ui 'live' @{ T = $t; Now = (Get-Date).ToString('HH:mm:ss') }
+            Start-Sleep -Milliseconds 1500
+        }
+    }
+
+    # Ekran kartı sekmesi açıkken sıcaklık, kullanım, saat hızı, bellek, güç ve fanı 1,5 sn'de bir günceller (NVIDIA: nvidia-smi, diğerleri: Watch-GpuGeneric)
     function Watch-Gpu {
         if ($sync.GpuLiveRunning) { return }
         $sync.GpuLiveRunning = $true
         try {
             $smi = (Get-Command nvidia-smi.exe -ErrorAction SilentlyContinue).Source
             if (-not $smi -and (Test-Path "$env:SystemRoot\System32\nvidia-smi.exe")) { $smi = "$env:SystemRoot\System32\nvidia-smi.exe" }
-            if (-not $smi) {
-                $g = Get-GpuList | Select-Object -First 1
-                $note = if ($g.V -eq 'NVIDIA') { 'Canlı izleme için NVIDIA sürücüsünü güncelle.' }
-                        else { "Canlı izleme şimdilik NVIDIA ekran kartlarında çalışıyor. $($g.V) için MSI Afterburner veya HWiNFO kullanabilirsin." }
-                Send-Ui 'live-na' $note
-                return
-            }
+            if (-not $smi -or $sync.GpuForceGeneric) { Watch-GpuGeneric; return }
             $ci = [Globalization.CultureInfo]::InvariantCulture
             while ($sync.GpuLive) {
                 $line = & $smi --query-gpu=temperature.gpu,utilization.gpu,clocks.gr,clocks.max.gr,memory.used,memory.total,power.draw,power.limit,fan.speed --format=csv,noheader,nounits 2>$null |
@@ -1429,6 +1540,20 @@ public static class LicanyNative {
         public short dmLogPixels; public int dmBitsPerPel, dmPelsWidth, dmPelsHeight, dmDisplayFlags, dmDisplayFrequency;
         public int dmICMMethod, dmICMIntent, dmMediaType, dmDitherType, dmReserved1, dmReserved2, dmPanningWidth, dmPanningHeight; }
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern bool EnumDisplaySettings(string dev, int mode, ref DEVMODE dm);
+    [DllImport("kernel32.dll", CharSet = CharSet.Unicode, SetLastError = true)] static extern IntPtr CreateFile(string name, uint access, uint share, IntPtr sec, uint disp, uint flags, IntPtr tmpl);
+    [DllImport("kernel32.dll", SetLastError = true)] static extern bool DeviceIoControl(IntPtr h, uint code, byte[] inBuf, int inSize, byte[] outBuf, int outSize, out int ret, IntPtr ov);
+    [DllImport("kernel32.dll")] static extern bool CloseHandle(IntPtr h);
+    // Sürücünün bulunduğu disk dönen plakalı mı (HDD)? 1: HDD, 0: SSD, -1: bilinmiyor. Yönetici izni gerekmez.
+    public static int SeekPenalty(string drive) {
+        IntPtr h = CreateFile(@"\\.\" + drive.TrimEnd('\\'), 0, 3, IntPtr.Zero, 3, 0, IntPtr.Zero);
+        if (h == IntPtr.Zero || h == new IntPtr(-1)) return -1;
+        try {
+            byte[] q = new byte[12]; q[0] = 7;   // StorageDeviceSeekPenaltyProperty, PropertyStandardQuery
+            byte[] o = new byte[12]; int r;
+            if (!DeviceIoControl(h, 0x2D1400, q, q.Length, o, o.Length, out r, IntPtr.Zero) || r < 9) return -1;
+            return o[8] != 0 ? 1 : 0;
+        } finally { CloseHandle(h); }
+    }
     [DllImport("kernel32.dll")] static extern uint GetSystemFirmwareTable(uint sig, uint id, byte[] buf, uint size);
     // RAM modüllerini WMI olmadan, doğrudan BIOS'un SMBIOS tablosundan (tip 17) okur: { MB, tür, hız, çalışan hız }
     public static System.Collections.Generic.List<int[]> MemoryDevices() {
@@ -1486,7 +1611,7 @@ public static class LicanyNative {
             $lp = [Math]::Max([Environment]::ProcessorCount, @(Get-ChildItem 'HKLM:\HARDWARE\DESCRIPTION\System\CentralProcessor' -ErrorAction SilentlyContinue).Count)
             $sub += "$lp iş parçacığı"
             if ($p.'~MHz') { $sub += '{0:N1} GHz' -f ($p.'~MHz' / 1000) }
-            $i.Cpu = @((($p.ProcessorNameString -replace '\s+', ' ').Trim()), ($sub -join '  ·  '))
+            $i.Cpu = @((($p.ProcessorNameString -replace '\((R|TM|tm)\)|\s+CPU\b|\s+\d+-Core Processor', '' -replace '\s+', ' ').Trim()), ($sub -join '  ·  '))
         } catch { $i.Cpu = @('-', '') }
 
         try {
@@ -1520,7 +1645,8 @@ public static class LicanyNative {
                 $fn = (Get-ItemProperty -LiteralPath "HKLM:\SYSTEM\CurrentControlSet\Enum\$id" -ErrorAction SilentlyContinue).FriendlyName
                 $name = if ($fn) { $fn } elseif ($id -match 'Prod_([^\\&]+)') { $Matches[1] -replace '_', ' ' } else { $id }
             }
-            $kind = if ($enum.'0' -match 'NVMe') { 'NVMe SSD  ·  ' } else { '' }
+            $sp = try { [LicanyNative]::SeekPenalty($env:SystemDrive) } catch { -1 }
+            $kind = if ($enum.'0' -match 'NVMe') { 'NVMe SSD  ·  ' } elseif ($sp -eq 0) { 'SSD  ·  ' } elseif ($sp -eq 1) { 'HDD (mekanik disk)  ·  ' } else { '' }
             $sub = '{0}{1} {2:N0} GB, {3:N0} GB boş' -f $kind, $env:SystemDrive, ($sys.TotalSize / 1GB), ($sys.AvailableFreeSpace / 1GB)
             if ($enum.Count -gt 1) { $sub += "  ·  +$($enum.Count - 1) disk" }
             $i.Disk = @($(if ($name) { $name } else { 'Sistem diski' }), $sub)
@@ -1694,27 +1820,34 @@ public static class LicanyNative {
             else { & $add 'disk' 'Sistem diski' 'ok' "$freeGb GB boş (%$pct)" 'Yeterince boş alan var.' }
         } catch { }
 
+        # 10b) Windows mekanik diskte (HDD) mi? Eski ofis bilgisayarlarındaki yavaşlığın en büyük sebebi
+        try {
+            $sp = [LicanyNative]::SeekPenalty($env:SystemDrive)
+            if ($sp -eq 1) {
+                & $add 'hdd' 'Windows diski' 'warn' 'Mekanik disk (HDD)' "Windows dönen plakalı eski tip bir diskte çalışıyor. Yavaş açılış, programların geç açılması ve Görev Yöneticisi'nde sürekli %100 disk kullanımı bundan olur; hiçbir ayar bunu tam düzeltemez. Bu bilgisayarın alabileceği en büyük hızlanma bir SSD'ye geçmek: açılış dakikalardan saniyelere iner."
+            } elseif ($sp -eq 0) {
+                $enum = Get-ItemProperty 'HKLM:\SYSTEM\CurrentControlSet\Services\disk\Enum' -ErrorAction SilentlyContinue
+                & $add 'hdd' 'Windows diski' 'ok' $(if ($enum.'0' -match 'NVMe') { 'NVMe SSD' } else { 'SSD' }) "Windows hızlı bir SSD'de çalışıyor."
+            }
+        } catch { }
+
+        # 10c) Toplam RAM miktarı
+        try {
+            $ms = New-Object LicanyNative+MEMORYSTATUSEX
+            [void][LicanyNative]::GlobalMemoryStatusEx($ms)
+            $gb = [Math]::Round($ms.ullTotalPhys / 1GB)
+            if ($gb -le 6) {
+                & $add 'ramgb' 'RAM miktarı' 'warn' "$gb GB" "Windows tek başına 3-4 GB kullanıyor. Tarayıcı, Office veya muhasebe programı açılınca bellek yetmez ve Windows diske yazmaya başlar; bilgisayar bu yüzden yavaşlar. Günlük iş için en az 8 GB, oyun için 16 GB önerilir. RAM eklemek genelde ucuz ve tak-çalıştır bir yükseltmedir."
+            } elseif ($gb -le 12) {
+                & $add 'ramgb' 'RAM miktarı' 'info' "$gb GB" "Günlük iş ve hafif oyunlar için yeterli. Güncel oyunlarda ve aynı anda çok sekme açıkken 16 GB daha rahat eder."
+            } else { & $add 'ramgb' 'RAM miktarı' 'ok' "$gb GB" 'Oyun ve günlük iş için yeterli bellek var.' }
+        } catch { }
+
         # 11) Başlangıçta açılan programlar
         try {
-            $n = 0
-            $ap = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved'
-            foreach ($src in @(@('HKCU:\Software\Microsoft\Windows\CurrentVersion\Run', "$ap\Run"), @('HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run', "$ap\Run"),
-                               @('HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Run', "$ap\Run32"))) {
-                $k = Get-Item -LiteralPath $src[0] -ErrorAction SilentlyContinue
-                if (-not $k) { continue }
-                $appr = Get-ItemProperty -LiteralPath $src[1] -ErrorAction SilentlyContinue
-                foreach ($v in $k.GetValueNames()) {
-                    if (-not $v) { continue }
-                    $b = $appr.$v
-                    if ($b -is [byte[]] -and $b.Count -and ($b[0] % 2) -eq 1) { continue }   # kullanıcı devre dışı bırakmış
-                    $n++
-                }
-            }
-            foreach ($f in @([Environment]::GetFolderPath('Startup'), [Environment]::GetFolderPath('CommonStartup'))) {
-                $n += @(Get-ChildItem -LiteralPath $f -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'desktop.ini' }).Count
-            }
-            if ($n -gt 8) { & $add 'startup' 'Başlangıç programları' 'warn' "$n program" 'Bilgisayar açılınca bu kadar program kendiliğinden başlıyor ve oyun sırasında da arka planda çalışmaya devam ediyor. Kullanmadıklarını kapat.' 'Başlangıç ayarlarını aç' 'uri:ms-settings:startupapps' }
-            else { & $add 'startup' 'Başlangıç programları' 'ok' "$n program" 'Açılışta kendiliğinden başlayan program sayısı makul.' 'Listeyi aç' 'uri:ms-settings:startupapps' }
+            $n = @(Get-StartupApps | Where-Object { $_.On }).Count
+            if ($n -gt 8) { & $add 'startup' 'Başlangıç programları' 'warn' "$n program" 'Bilgisayar açılınca bu kadar program kendiliğinden başlıyor; açılış uzar ve hepsi arka planda çalışmaya devam eder. Kullanmadıklarını kapat.' 'Listeyi aç' 'nav:NavTools' }
+            else { & $add 'startup' 'Başlangıç programları' 'ok' "$n program" 'Açılışta kendiliğinden başlayan program sayısı makul.' 'Listeyi aç' 'nav:NavTools' }
         } catch { }
 
         # 12) Uzun süredir yeniden başlatılmadı
@@ -1759,6 +1892,199 @@ public static class LicanyNative {
         Set-Status 'Windows Oyun Modu açılıyor...'
         Write-RegValue 'HKCU:\Software\Microsoft\GameBar' 'AutoGameModeEnabled' 'DWord' 1
         Set-Status 'Windows Oyun Modu açıldı.'
+    }
+
+    # ── Oyuna girmeden önce: açık programlar (Windows'un kendi dosyaları ve bu program listelenmez) ──
+    $PrepKeep = @('Discord', 'Steam', 'steamwebhelper', 'EpicGamesLauncher', 'EpicWebHelper', 'Battle.net', 'Agent', 'RiotClientServices', 'RiotClientUx',
+                  'RiotClientUxRender', 'vgtray', 'EADesktop', 'EABackgroundService', 'upc', 'UbisoftConnect', 'GalaxyClient', 'FACEIT', 'faceitclient', 'Overwolf',
+                  'Spotify', 'obs64', 'ts3client_win64', 'TeamSpeak', 'Medal', 'MSIAfterburner', 'RTSS', 'NVIDIA app', 'NVIDIA Overlay', 'RadeonSoftware',
+                  'iCUE', 'lghub', 'lghub_agent', 'RazerAppEngine', 'Razer Synapse 3', 'SteelSeriesGG', 'SteelSeriesEngine', 'WootilityAgent', 'Wootility')
+    $PrepSafe = @('OneDrive', 'ms-teams', 'Teams', 'Skype', 'Dropbox', 'GoogleDriveFS', 'AdobeARM', 'CCXProcess', 'Creative Cloud', 'CCLibrary', 'AdobeCollabSync',
+                  'acrotray', 'jusched', 'iTunesHelper', 'PhoneExperienceHost', 'YourPhone', 'Widgets', 'WidgetService', 'CrossDeviceService')
+    $PrepSkip = @('explorer', 'powershell', 'pwsh', 'WindowsTerminal', 'OpenConsole', 'conhost', 'cmd', 'Taskmgr', 'dwm', 'ctfmon', 'SecurityHealthSystray',
+                  'MsMpEng', 'NisSrv', 'audiodg', 'nvcontainer', 'NVDisplay.Container', 'atieclxx', 'amdfendrsr', 'ShellExperienceHost', 'StartMenuExperienceHost',
+                  'SearchHost', 'TextInputHost', 'LockApp', 'ApplicationFrameHost', 'SystemSettings', 'RuntimeBroker', 'msedgewebview2')
+
+    function Get-PrepApps {
+        $sid = [Diagnostics.Process]::GetCurrentProcess().SessionId
+        $win = $env:windir.TrimEnd('\') + '\'
+        $all = @(Get-Process -ErrorAction SilentlyContinue | Where-Object {
+            $_.SessionId -eq $sid -and $_.Id -ne $PID -and $PrepSkip -notcontains $_.ProcessName -and
+            $_.Path -and -not $_.Path.StartsWith($win, [StringComparison]::OrdinalIgnoreCase) })
+        $list = foreach ($g in ($all | Group-Object ProcessName)) {
+            $mb = [Math]::Round((($g.Group | Measure-Object WorkingSet64 -Sum).Sum) / 1MB)
+            if ($mb -lt 40) { continue }
+            $p = $g.Group[0]
+            $name = try { ([Diagnostics.FileVersionInfo]::GetVersionInfo($p.Path).FileDescription).Trim() } catch { '' }
+            if (-not $name -or $name.Length -gt 40) { $name = $g.Name }
+            $wins = @($g.Group | Where-Object { $_.MainWindowHandle -ne [IntPtr]::Zero }).Count
+            $keep = $PrepKeep -contains $g.Name
+            $safe = ($PrepSafe -contains $g.Name) -or ($g.Name -eq 'msedge' -and $wins -eq 0)
+            @{ N = $name; P = $g.Name; MB = $mb; Win = $wins; Keep = $keep; On = ($safe -and -not $keep) }
+        }
+        @($list | Sort-Object { $_.MB } -Descending | Select-Object -First 14)
+    }
+
+    function Update-Prep { Send-Ui 'prep' @(Get-PrepApps) }
+
+    function Get-AvailRam {
+        Initialize-Native
+        $m = New-Object LicanyNative+MEMORYSTATUSEX; [void][LicanyNative]::GlobalMemoryStatusEx($m); [long]$m.ullAvailPhys
+    }
+
+    # Pencereli programlara "kapan" denir (kaydedilmemiş belge varsa program sorar); penceresiz arka plan programları sonlandırılır
+    function Close-PrepApps([string[]]$Names) {
+        $before = Get-AvailRam
+        Set-Status 'Seçilen programlar kapatılıyor...'
+        foreach ($n in $Names) {
+            $ps = @(Get-Process -Name $n -ErrorAction SilentlyContinue)
+            $w = @($ps | Where-Object { $_.MainWindowHandle -ne [IntPtr]::Zero })
+            if ($w.Count) { foreach ($p in $w) { try { [void]$p.CloseMainWindow() } catch { } } }
+            else { $ps | Stop-Process -Force -ErrorAction SilentlyContinue }
+        }
+        $left = @()
+        for ($i = 0; $i -lt 20; $i++) {
+            Start-Sleep -Milliseconds 250
+            $left = @($Names | Where-Object { @(Get-Process -Name $_ -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne [IntPtr]::Zero }).Count })
+            if (-not $left.Count) { break }
+        }
+        # Penceresi kapanıp arka planda (sistem tepsisinde) kalanlar da kapatılır; kaydetmeyi bekleyen pencereye dokunulmaz
+        foreach ($n in $Names) { if ($left -notcontains $n) { Get-Process -Name $n -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue } }
+        Start-Sleep -Milliseconds 800
+        $freed = (Get-AvailRam) - $before
+        $msg = if ($freed -gt 50MB) { "Programlar kapatıldı, $(Format-Size $freed) bellek boşaldı." } else { 'Programlar kapatıldı.' }
+        if ($left.Count) { $msg += " Kapanmayan: $($left -join ', ') (kaydetmeni bekliyor olabilir)." }
+        Set-Status $msg
+        Update-Prep
+    }
+
+    # ── İnternet ve oyun sunucusu ping testi: modem, internet ve oyun sunucularına aynı anda 20 tur ping ──
+    function Test-Network {
+        $targets = New-Object Collections.ArrayList
+        $wifi = $false
+        try {
+            foreach ($nic in [Net.NetworkInformation.NetworkInterface]::GetAllNetworkInterfaces()) {
+                if ($nic.OperationalStatus -ne 'Up' -or $nic.NetworkInterfaceType -in 'Loopback', 'Tunnel') { continue }
+                $gw = $nic.GetIPProperties().GatewayAddresses | Where-Object { $_.Address.AddressFamily -eq 'InterNetwork' -and "$($_.Address)" -ne '0.0.0.0' } | Select-Object -First 1
+                if ($gw) {
+                    $wifi = $nic.NetworkInterfaceType -eq 'Wireless80211'
+                    [void]$targets.Add(@{ K = 'gw'; N = 'Modem'; S = $(if ($wifi) { 'Wi-Fi ile bağlısın' } else { 'Kabloyla bağlısın' }); H = "$($gw.Address)" })
+                    break
+                }
+            }
+        } catch { }
+        [void]$targets.Add(@{ K = 'net'; N = 'İnternet'; S = 'Cloudflare (1.1.1.1)'; H = '1.1.1.1' })
+        # CS2 sunucuları her testte Valve'ın kendi listesinden alınır (elle yazılmış adres yok)
+        try {
+            $cfg = Invoke-RestMethod 'https://api.steampowered.com/ISteamApps/GetSDRConfig/v1/?appid=730' -TimeoutSec 4
+            foreach ($p in @(@('vie', 'Viyana'), @('fra', 'Frankfurt'))) {
+                $r = @($cfg.pops.($p[0]).relays) | Select-Object -First 1
+                if ($r.ipv4) { [void]$targets.Add(@{ K = 'game'; N = "CS2 · $($p[1])"; S = 'Valve resmi sunucusu'; H = $r.ipv4 }) }
+            }
+        } catch { }
+        [void]$targets.Add(@{ K = 'game'; N = 'Avrupa veri merkezi'; S = 'AWS Frankfurt · birçok oyunun Avrupa sunucusu burada'; H = 'dynamodb.eu-central-1.amazonaws.com' })
+
+        $res = @(foreach ($t in $targets) { ,(New-Object Collections.ArrayList) })
+        Send-Ui 'net' @{ Phase = 'start'; T = @($targets | ForEach-Object { @{ N = $_.N; S = $_.S } }) }
+        $rounds = 20
+        for ($r = 0; $r -lt $rounds; $r++) {
+            $t0 = Get-Date
+            $pings = @(); $tasks = @()
+            foreach ($t in $targets) { $p = New-Object Net.NetworkInformation.Ping; $pings += $p; $tasks += $p.SendPingAsync($t.H, 1000) }
+            try { [void][Threading.Tasks.Task]::WaitAll([Threading.Tasks.Task[]]$tasks, 3000) } catch { }
+            for ($i = 0; $i -lt $tasks.Count; $i++) {
+                $v = -1
+                try { if ($tasks[$i].Status -eq 'RanToCompletion' -and $tasks[$i].Result.Status -eq 'Success') { $v = [int]$tasks[$i].Result.RoundtripTime } } catch { }
+                [void]$res[$i].Add($v)
+                $pings[$i].Dispose()
+            }
+            $stats = @(for ($i = 0; $i -lt $targets.Count; $i++) { Get-PingStats $res[$i] })
+            Send-Ui 'net' @{ Phase = 'tick'; R = $stats; P = ($r + 1) / $rounds }
+            $left = 220 - ((Get-Date) - $t0).TotalMilliseconds
+            if ($left -gt 0) { Start-Sleep -Milliseconds ([int]$left) }
+        }
+
+        # Sonucu yorumla: sorun evin içinde mi, sağlayıcıda mı, sunucuya giden yolda mı
+        $st = @{}; for ($i = 0; $i -lt $targets.Count; $i++) { if (-not $st[$targets[$i].K]) { $st[$targets[$i].K] = @() }; $st[$targets[$i].K] += Get-PingStats $res[$i] }
+        $gw = @($st['gw'])[0]; $net = @($st['net'])[0]; $games = @($st['game'] | Where-Object { $_ })
+        $reach = @($games | Where-Object { $_.Avg -ge 0 })
+        if ($gw -and ($gw.Loss -gt 0 -or $gw.Jit -ge 5 -or $gw.Avg -ge 10)) {
+            $lvl = 'warn'
+            $msg = "Sorun evinin içinde: bilgisayar ile modem arasındaki bağlantı dalgalı" + $(if ($gw.Loss -gt 0) { " ve paket kaybı var (%$($gw.Loss))" } else { '' }) + ". Oyunda ışınlanma ve geç vuruş hissi buradan gelir. " +
+                   $(if ($wifi) { "Mümkünse kablo kullan; olmuyorsa modeme yaklaş ve 5 GHz ağa bağlan." } else { 'Ethernet kablosunu ve modemdeki girişi değiştirmeyi dene.' })
+        } elseif ($net -and ($net.Avg -lt 0 -or $net.Loss -gt 0 -or $net.Jit -ge 10)) {
+            $lvl = 'warn'
+            $msg = 'Evinin içi temiz ama internet sağlayıcının hattında ' + $(if ($net.Avg -lt 0) { 'bağlantı kurulamadı.' } elseif ($net.Loss -gt 0) { "paket kaybı var (%$($net.Loss))." } else { 'dalgalanma var.' }) + ' Sorun sürerse sağlayıcını arayıp bu sonucu söyleyebilirsin.'
+        } elseif (@($reach | Where-Object { $_.Loss -gt 0 }).Count) {
+            $lvl = 'info'
+            $msg = 'Modemin ve internetin temiz, ama oyun sunucusuna giden yolda biraz paket kaybı var. Bu genelde sağlayıcı ile sunucu arasındaki hattan kaynaklanır ve geçicidir; birkaç dakika sonra tekrar dene.'
+        } else {
+            $lvl = 'ok'
+            $msg = 'Bağlantın temiz: paket kaybı yok, dalgalanma düşük.' + $(if ($wifi) { " Wi-Fi'de olduğun halde sonuç iyi; yine de kablo her zaman daha kararlıdır." } else { '' }) + ' Oyunda takılma hissediyorsan sebep büyük ihtimalle internet değil; FPS ve sistem gecikmesine bak.'
+        }
+        Send-Ui 'net' @{ Phase = 'done'; L = $lvl; M = $msg }
+    }
+
+    function Get-PingStats($List) {
+        $ok = @($List | Where-Object { $_ -ge 0 })
+        $n = @($List).Count
+        $avg = if ($ok.Count) { [int][Math]::Round(($ok | Measure-Object -Average).Average) } else { -1 }
+        $jit = 0; if ($ok.Count -gt 1) { $d = for ($i = 1; $i -lt $ok.Count; $i++) { [Math]::Abs($ok[$i] - $ok[$i - 1]) }; $jit = [Math]::Round(($d | Measure-Object -Average).Average, 1) }
+        $loss = if ($n) { [int][Math]::Round(100 * ($n - $ok.Count) / $n) } else { 0 }
+        @{ Avg = $avg; Jit = $jit; Loss = $loss; N = $n }
+    }
+
+    # ── Açılışta başlayan programlar (Run kayıtları + Başlangıç klasörleri). Açık/kapalı bilgisi Görev Yöneticisi'nin kullandığı StartupApproved kaydında tutulur ──
+    function Get-StartupSources {
+        $ap = 'Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved'
+        @(
+            @{ Kind = 'reg'; Key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'; Appr = "HKCU:\$ap\Run"; Scope = 'Sadece sen' }
+            @{ Kind = 'reg'; Key = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run'; Appr = "HKLM:\$ap\Run"; Scope = 'Tüm kullanıcılar' }
+            @{ Kind = 'reg'; Key = 'HKLM:\SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Run'; Appr = "HKLM:\$ap\Run32"; Scope = 'Tüm kullanıcılar' }
+            @{ Kind = 'dir'; Key = [Environment]::GetFolderPath('Startup'); Appr = "HKCU:\$ap\StartupFolder"; Scope = 'Başlangıç klasörü' }
+            @{ Kind = 'dir'; Key = [Environment]::GetFolderPath('CommonStartup'); Appr = "HKLM:\$ap\StartupFolder"; Scope = 'Başlangıç klasörü' }
+        )
+    }
+
+    function Get-StartupApps {
+        $win = $env:windir.TrimEnd('\') + '\'
+        $care = 'audio|sound|realtek|touchpad|synaptics|elan|precision|antivir|kaspersky|eset|avast|avg|bitdefender|norton|mcafee|defender|bluetooth|onedrive'
+        $list = New-Object Collections.ArrayList
+        foreach ($s in Get-StartupSources) {
+            $appr = Get-ItemProperty -LiteralPath $s.Appr -ErrorAction SilentlyContinue
+            $entries = @()
+            if ($s.Kind -eq 'reg') {
+                $k = Get-Item -LiteralPath $s.Key -ErrorAction SilentlyContinue
+                if ($k) { $entries = @($k.GetValueNames() | Where-Object { $_ } | ForEach-Object { @{ V = $_; Cmd = "$($k.GetValue($_))" } }) }
+            } elseif ($s.Key -and (Test-Path -LiteralPath $s.Key)) {
+                $entries = @(Get-ChildItem -LiteralPath $s.Key -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'desktop.ini' } | ForEach-Object { @{ V = $_.Name; Cmd = $_.FullName } })
+            }
+            foreach ($e in $entries) {
+                $cmd = [Environment]::ExpandEnvironmentVariables($e.Cmd)
+                $exe = if ($cmd -match '^\s*"([^"]+)"') { $Matches[1] } elseif ($cmd -match '^\s*(.+?\.exe)\b') { $Matches[1] } else { $cmd.Trim() }
+                if ($exe -like '*.lnk') { try { $exe = (New-Object -ComObject WScript.Shell).CreateShortcut($exe).TargetPath } catch { } }
+                if ($exe -and $exe.StartsWith($win, [StringComparison]::OrdinalIgnoreCase)) { continue }   # Windows'un kendi bileşenleri listelenmez
+                $name = ''; $co = ''
+                if ($exe -and (Test-Path -LiteralPath $exe -PathType Leaf -ErrorAction SilentlyContinue)) {
+                    try { $vi = [Diagnostics.FileVersionInfo]::GetVersionInfo($exe); $name = "$($vi.FileDescription)".Trim(); $co = "$($vi.CompanyName)".Trim() } catch { }
+                }
+                if (-not $name -or $name.Length -gt 40) { $name = [IO.Path]::GetFileNameWithoutExtension($e.V) }
+                $b = $appr.($e.V)
+                $on = -not ($b -is [byte[]] -and $b.Count -and ($b[0] % 2) -eq 1)
+                [void]$list.Add(@{ N = $name; Co = $co; Scope = $s.Scope; On = $on; V = $e.V; Appr = $s.Appr; Care = [bool]("$name $co $exe" -match $care) })
+            }
+        }
+        @($list | Sort-Object { -not $_.On }, { $_.N })
+    }
+
+    function Update-Startup { Send-Ui 'startup' @(Get-StartupApps) }
+
+    # Görev Yöneticisi ile aynı biçim: 02 = açık, 03 + kapatılma zamanı = kapalı
+    function Set-StartupApp([string]$Appr, [string]$Value, [bool]$On) {
+        if (-not (Test-Path -LiteralPath $Appr)) { New-Item -Path $Appr -Force | Out-Null }
+        $b = New-Object byte[] 12
+        if ($On) { $b[0] = 2 } else { $b[0] = 3; [BitConverter]::GetBytes([DateTime]::Now.ToFileTime()).CopyTo($b, 4) }
+        Set-ItemProperty -LiteralPath $Appr -Name $Value -Value $b -Type Binary
     }
 
     # ── Gecikme ölçümü (ayrı, sessiz bir süreçte çalışır: programın kendi bellek temizliği ölçümü bozmasın) ──
@@ -1983,7 +2309,7 @@ public class LicanyMouse : NativeWindow {
         Initialize-Probe
         $cp = Get-ItemProperty 'HKLM:\HARDWARE\DESCRIPTION\System\CentralProcessor\0' -ErrorAction SilentlyContinue
         $b = Get-ItemProperty 'HKLM:\HARDWARE\DESCRIPTION\System\BIOS' -ErrorAction SilentlyContinue
-        $cpu = ([string]$cp.ProcessorNameString -replace '\s+', ' ').Trim()
+        $cpu = ([string]$cp.ProcessorNameString -replace '\((R|TM|tm)\)|\s+CPU\b|\s+\d+-Core Processor', '' -replace '\s+', ' ').Trim()
         $r = @{
             Cpu = $cpu; Laptop = (Test-Laptop)
             Board = ("$($b.BaseBoardManufacturer) $($b.BaseBoardProduct)" -replace '\s+', ' ').Trim()
@@ -2452,6 +2778,7 @@ $sync.CoreText = $Core.ToString()
                         <RadioButton x:Name="NavOptimize" Style="{StaticResource Nav}" Tag="&#xE945;" Content="Optimizasyon" IsChecked="True"/>
                         <RadioButton x:Name="NavHealth" Style="{StaticResource Nav}" Tag="&#xE95E;" Content="Kontrol"/>
                         <RadioButton x:Name="NavLatency" Style="{StaticResource Nav}" Tag="&#xE916;" Content="Gecikme testi"/>
+                        <RadioButton x:Name="NavNet" Style="{StaticResource Nav}" Tag="&#xE701;" Content="İnternet testi"/>
                         <RadioButton x:Name="NavDrivers" Style="{StaticResource Nav}" Tag="&#xE772;" Content="Sürücüler"/>
                         <RadioButton x:Name="NavApps" Style="{StaticResource Nav}" Tag="&#xE896;" Content="Programlar"/>
                         <RadioButton x:Name="NavTweaks" Style="{StaticResource Nav}" Tag="&#xE713;" Content="Ayarlar"/>
@@ -2855,7 +3182,7 @@ $sync.CoreText = $Core.ToString()
                     </Grid.RowDefinitions>
                     <StackPanel>
                         <TextBlock Text="Bilgisayar kontrolü" Style="{StaticResource PageTitle}"/>
-                        <TextBlock Text="FPS'i gerçekten etkileyen noktaları tarar. Hiçbir şeyi kendiliğinden değiştirmez; düzeltmek istediğin şeyin yanındaki butona basarsın." Style="{StaticResource PageSub}"/>
+                        <TextBlock Text="Bilgisayarı yavaşlatan ve FPS'i gerçekten etkileyen noktaları tarar. Hiçbir şeyi kendiliğinden değiştirmez; düzeltmek istediğin şeyin yanındaki butona basarsın." Style="{StaticResource PageSub}"/>
                         <Border Margin="0,20,6,14" CornerRadius="16" Padding="22,18" BorderBrush="#1E2418" BorderThickness="1">
                             <Border.Background>
                                 <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
@@ -2984,6 +3311,49 @@ $sync.CoreText = $Core.ToString()
                                 </Grid>
                             </Border>
                             <TextBlock x:Name="TxtMouseTip" Visibility="Collapsed" Foreground="#7D838F" FontSize="12" TextWrapping="Wrap" LineHeight="18" Margin="2,10,0,0"/>
+
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+
+                <!-- İnternet testi -->
+                <Grid x:Name="PageNet" Grid.Row="1" Visibility="Collapsed" Margin="36,0,30,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    <StackPanel>
+                        <TextBlock Text="İnternet testi" Style="{StaticResource PageTitle}"/>
+                        <TextBlock Text="Oyunda lag var ama sebebi belli değil mi? Modemine, internete ve oyun sunucularına ping atıp sorunun evinin içinde mi, internet sağlayıcında mı yoksa sunucuya giden yolda mı olduğunu gösterir." Style="{StaticResource PageSub}"/>
+                    </StackPanel>
+                    <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="0,20,0,0" Padding="0,0,6,0">
+                        <StackPanel Margin="0,0,0,12">
+                            <Border CornerRadius="16" Padding="22,18" BorderBrush="#1E2418" BorderThickness="1">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#0F1210" Offset="0"/>
+                                        <GradientStop Color="#141A0E" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <StackPanel>
+                                    <Grid>
+                                        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                                        <StackPanel Margin="0,0,16,0" VerticalAlignment="Center">
+                                            <TextBlock Text="Lag sende mi, internette mi?" FontWeight="SemiBold" FontSize="18"/>
+                                            <TextBlock Text="Her birine 20 ping atılır; gecikme, dalgalanma ve paket kaybı ölçülür. 5 saniye kadar sürer."
+                                                       Foreground="#8A909B" FontSize="12.5" TextWrapping="Wrap" LineHeight="18" Margin="0,5,0,0"/>
+                                        </StackPanel>
+                                        <Button x:Name="BtnNetRun" Grid.Column="1" Style="{StaticResource Primary}" Content="Testi başlat" VerticalAlignment="Center"/>
+                                    </Grid>
+                                    <StackPanel x:Name="NetHost" Margin="0,10,0,0"/>
+                                    <Border x:Name="NetVerdict" Visibility="Collapsed" CornerRadius="10" Padding="14,12" Margin="0,12,0,0">
+                                        <TextBlock x:Name="TxtNetVerdict" FontSize="13" TextWrapping="Wrap" LineHeight="19"/>
+                                    </Border>
+                                </StackPanel>
+                            </Border>
+                            <Border Background="#0E1013" BorderBrush="#1A1D22" BorderThickness="1" CornerRadius="12" Padding="16,14" Margin="0,12,0,0">
+                                <TextBlock Foreground="#7D838F" FontSize="12" TextWrapping="Wrap" LineHeight="18"><Run Text="Nasıl okunur?" Foreground="#C9CDD4" FontWeight="SemiBold"/><Run Text="  Modem satırında dalgalanma ya da kayıp varsa sorun evinin içindedir (çoğunlukla Wi-Fi). Modem temiz ama İnternet satırı bozuksa sorun internet sağlayıcındadır. CS2 sunucuları her testte Valve'ın resmi listesinden alınır. Valorant ve LoL (Riot) sunucuları dışarıdan gelen ping'e cevap vermez; onlarda oyunun kendi ping göstergesine bak."/></TextBlock>
+                            </Border>
                         </StackPanel>
                     </ScrollViewer>
                 </Grid>
@@ -3068,7 +3438,50 @@ $sync.CoreText = $Core.ToString()
                         <TextBlock Text="Temizlik ve onarım işleri tek tıkla." Style="{StaticResource PageSub}"/>
                     </StackPanel>
                     <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="0,20,0,0" Padding="0,0,6,0">
-                        <UniformGrid x:Name="ToolsHost" Columns="2" Margin="-6,0,-6,0" VerticalAlignment="Top"/>
+                        <StackPanel>
+                            <!-- Oyuna girmeden önce: açık programları kapatıp RAM boşaltır (hiçbir ayarı kalıcı değiştirmez) -->
+                            <Border Background="#101215" BorderBrush="#1D2416" BorderThickness="1" CornerRadius="14" Padding="20,18" Margin="0,0,0,8">
+                                <StackPanel>
+                                    <Grid>
+                                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                                        <Border Width="40" Height="40" CornerRadius="11" Background="#1A2010" VerticalAlignment="Top">
+                                            <TextBlock Text="&#xE7FC;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="17" Foreground="#B8F23A" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="14,0,14,0">
+                                            <TextBlock Text="Oyuna girmeden önce" FontWeight="SemiBold" FontSize="15" Foreground="#F2F3F5"/>
+                                            <TextBlock x:Name="TxtPrepSub" Text="Şu an açık olan ve bellek kullanan programlar. Seçtiklerin kapanır, açık belgesi olan program önce kaydetmeni ister. Ayarlara dokunulmaz; program bir dahaki açılışta normal şekilde gelir."
+                                                       Foreground="#7D838F" FontSize="12" TextWrapping="Wrap" LineHeight="18" Margin="0,5,0,0"/>
+                                        </StackPanel>
+                                        <Button x:Name="BtnPrepScan" Grid.Column="2" Style="{StaticResource Ghost}" Content="Yenile" VerticalAlignment="Top"/>
+                                    </Grid>
+                                    <StackPanel x:Name="PrepHost" Margin="0,14,0,0"/>
+                                    <Grid Margin="0,14,0,0">
+                                        <TextBlock x:Name="TxtPrepSum" Foreground="#8A909B" FontSize="13" VerticalAlignment="Center"/>
+                                        <Button x:Name="BtnPrepClose" Style="{StaticResource Primary}" Content="Seçilenleri kapat" HorizontalAlignment="Right"/>
+                                    </Grid>
+                                </StackPanel>
+                            </Border>
+                            <!-- Açılışta başlayan programlar: Görev Yöneticisi'nin kullandığı yöntemle aç/kapat (silinmez) -->
+                            <Border Background="#101215" BorderBrush="#1A1D22" BorderThickness="1" CornerRadius="14" Padding="20,18" Margin="0,0,0,8">
+                                <StackPanel>
+                                    <Grid>
+                                        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                                        <Border Width="40" Height="40" CornerRadius="11" Background="#171A20" VerticalAlignment="Top">
+                                            <TextBlock Text="&#xE7E8;" FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" FontSize="17" Foreground="#B8F23A" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="14,0,14,0">
+                                            <TextBlock Text="Açılışta başlayan programlar" FontWeight="SemiBold" FontSize="15" Foreground="#F2F3F5"/>
+                                            <TextBlock Text="Bilgisayar açılınca kendiliğinden başlayan programlar. Kapattığın program silinmez, sadece açılışta başlamaz; istediğin an tekrar açabilirsin. Bilgisayarın geç açılıyorsa ilk bakılacak yer burası."
+                                                       Foreground="#7D838F" FontSize="12" TextWrapping="Wrap" LineHeight="18" Margin="0,5,0,0"/>
+                                        </StackPanel>
+                                        <Button x:Name="BtnStartupScan" Grid.Column="2" Style="{StaticResource Ghost}" Content="Yenile" VerticalAlignment="Top"/>
+                                    </Grid>
+                                    <StackPanel x:Name="StartupHost" Margin="0,14,0,0"/>
+                                    <TextBlock x:Name="TxtStartupSum" Foreground="#8A909B" FontSize="12" Margin="0,10,0,0" TextWrapping="Wrap"/>
+                                </StackPanel>
+                            </Border>
+                            <UniformGrid x:Name="ToolsHost" Columns="2" Margin="-6,0,-6,0" VerticalAlignment="Top"/>
+                        </StackPanel>
                     </ScrollViewer>
                 </Grid>
 
@@ -3246,7 +3659,7 @@ foreach ($n in 'TitleBar', 'LogoBar', 'BtnMin', 'BtnClose', 'TxtRunning', 'TxtBa
                'BtnWuOff', 'TxtWuDesc', 'ChkRestore', 'TxtStatus', 'Progress', 'BtnSite', 'BtnRestart', 'BtnDefault', 'BtnApply',
                'TxtWuNow', 'TxtGamingInfo', 'TxtWorkInfo', 'NavOptimize', 'NavApps', 'NavTweaks', 'NavTools', 'NavSystem',
                'PageOptimize', 'PageApps', 'PageTweaks', 'PageTools', 'PageSystem', 'AppsHost', 'TxtAppCount', 'BtnAppsClear', 'BtnInstall',
-               'TweaksHost', 'ToolsHost', 'SysHost', 'TxtPower', 'BtnBalanced', 'BtnUltimate',
+               'BtnNetRun', 'NetHost', 'NetVerdict', 'TxtNetVerdict', 'StartupHost', 'TxtStartupSum', 'BtnStartupScan', 'TweaksHost', 'ToolsHost', 'TxtPrepSub', 'BtnPrepScan', 'PrepHost', 'TxtPrepSum', 'BtnPrepClose', 'SysHost', 'TxtPower', 'BtnBalanced', 'BtnUltimate',
                'NavGpu', 'PageGpu', 'TxtGpuName', 'TxtGpuSub', 'NvGuide', 'BtnNvGuideOpen', 'NvSteps', 'NvBody', 'TxtNvFoot', 'BtnNvPrev', 'BtnNvNext', 'BtnNvTool', 'ZoomLayer', 'TxtZoomNum', 'TxtZoomTitle', 'ZoomScroll', 'ZoomFrame', 'ZoomImg',
                'GpuToolsHost', 'GpuStressHost', 'ChkDesktop', 'Spin', 'Done', 'DoneIcon',
                'BtnNvcp', 'BtnGfx', 'GpuLiveHost', 'TxtLive', 'TxtLiveNote', 'LiveDot',
@@ -3254,7 +3667,7 @@ foreach ($n in 'TitleBar', 'LogoBar', 'BtnMin', 'BtnClose', 'TxtRunning', 'TxtBa
                'FxDone', 'FxDoneScale', 'FxDoneIcon', 'TxtFxTitle', 'TxtFxStep', 'FxBar', 'FxSteps', 'TxtFxHint', 'FxSum',
                'NavHealth', 'PageHealth', 'HealthHost', 'HealthRing', 'HealthSpin', 'HealthSpinRot', 'TxtHealthScore', 'TxtHealthTitle',
                'TxtHealthSub', 'BtnHealthScan',
-               'NavLatency', 'PageLatency', 'LatRing', 'LatSpin', 'LatSpinRot', 'TxtLatBig', 'TxtLatUnit', 'TxtLatTitle', 'TxtLatSub', 'BtnLatRun',
+               'NavNet', 'PageNet', 'NavLatency', 'PageLatency', 'LatRing', 'LatSpin', 'LatSpinRot', 'TxtLatBig', 'TxtLatUnit', 'TxtLatTitle', 'TxtLatSub', 'BtnLatRun',
                'LatTiles', 'LatCoreHost', 'TxtLatCoreNote', 'BtnLatDrivers', 'RunMouseHz', 'TxtMouseSub', 'BtnMouseRun', 'MouseArea', 'MouseFill',
                'MouseIcon', 'TxtMouseHint', 'TxtMouseTip',
                'NavDrivers', 'PageDrivers', 'TxtDrvCpu', 'TxtDrvBoard', 'DrvMain', 'TxtDrvMainLabel', 'TxtDrvMainState', 'TxtDrvMainTitle',
@@ -3467,6 +3880,9 @@ function Apply-Ui($Item) {
             if ($sync.Fx.Active -and -not $sync.Fx.Done -and $sync.Fx.Cur -le 0 -and $sync.Fx.Q.Count -eq 0) { $sync.TxtFxStep.Text = [string]$d }
         }
         'health' { Show-Health $d }
+        'prep' { Show-Prep $d }
+        'net' { Show-Net $d }
+        'startup' { Show-Startup $d }
         'drv' { Show-Drivers $d }
         'drv-err' { $sync.TxtDrvCpu.Text = 'Donanım bilgisi okunamadı'; $sync.TxtDrvBoard.Text = [string]$d; $sync.DrvAt = $null }
         'lat' { Show-Latency $d }
@@ -3644,7 +4060,7 @@ function Confirm-Action([string]$Text, [string]$Icon = 'Question') {
 
 # ── Menü ──
 $sync.Pages = @{ NavOptimize = $sync.PageOptimize; NavHealth = $sync.PageHealth; NavApps = $sync.PageApps; NavTweaks = $sync.PageTweaks; NavGpu = $sync.PageGpu
-                 NavTools = $sync.PageTools; NavSystem = $sync.PageSystem; NavLatency = $sync.PageLatency; NavDrivers = $sync.PageDrivers }
+                 NavTools = $sync.PageTools; NavSystem = $sync.PageSystem; NavLatency = $sync.PageLatency; NavNet = $sync.PageNet; NavDrivers = $sync.PageDrivers }
 foreach ($nav in $sync.Pages.Keys) {
     $sync[$nav].Add_Checked({
         foreach ($k in $sync.Pages.Keys) { $sync.Pages[$k].Visibility = if ($sync[$k].IsChecked) { 'Visible' } else { 'Collapsed' } }
@@ -3874,6 +4290,176 @@ foreach ($t in $Tools) {
     [void]$sync.ToolsHost.Children.Add($card)
 }
 
+# Oyuna girmeden önce: açık programlar listesi
+function Update-PrepSum {
+    $sel = @($sync.PrepRows | Where-Object { $_.T.IsChecked })
+    $mb = ($sel | ForEach-Object { $_.MB } | Measure-Object -Sum).Sum
+    $sync.TxtPrepSum.Inlines.Clear()
+    if ($sel.Count) {
+        $sync.TxtPrepSum.Inlines.Add((New-Object Windows.Documents.Run "$($sel.Count) program seçili  ·  yaklaşık "))
+        $r = New-Object Windows.Documents.Run $(if ($mb -ge 1024) { '{0:N1} GB' -f ($mb / 1024) } else { "$mb MB" })
+        $r.Foreground = New-Brush '#B8F23A'; $r.FontWeight = 'SemiBold'; $r.FontSize = 15
+        $sync.TxtPrepSum.Inlines.Add($r); $sync.TxtPrepSum.Inlines.Add((New-Object Windows.Documents.Run ' bellek boşalır'))
+    } else { $sync.TxtPrepSum.Inlines.Add((New-Object Windows.Documents.Run 'Kapatmak istediğin programları seç')) }
+    $sync.BtnPrepClose.IsEnabled = ($sel.Count -gt 0)
+}
+
+function Show-Prep($List) {
+    $items = @($List)
+    $sync.PrepHost.Children.Clear()
+    $sync.PrepRows = New-Object Collections.ArrayList
+    $sync.BtnPrepScan.IsEnabled = $true
+    if (-not $items.Count) {
+        [void]$sync.PrepHost.Children.Add((New-El "<TextBlock {NS} Text='Arka planda bellek kullanan program yok, bilgisayar oyuna hazır.' Foreground='#B8F23A' FontSize='13'/>"))
+        Update-PrepSum; return
+    }
+    $n = 0
+    foreach ($a in $items) {
+        $sub = if ($a.Keep) { 'oyunda lazım olabilir' } elseif ($a.Win) { 'açık pencere' } else { 'arka planda' }
+        $subColor = if ($a.Keep) { '#7CC4FF' } else { '#6E7480' }
+        $size = if ($a.MB -ge 1024) { '{0:N1} GB' -f ($a.MB / 1024) } else { "$($a.MB) MB" }
+        $row = New-El @"
+<Border {NS} BorderBrush='#1A1D22' BorderThickness='0,$(if ($n) { 1 } else { 0 }),0,0' Padding='0,9'>
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='Auto'/><ColumnDefinition Width='Auto'/></Grid.ColumnDefinitions>
+    <TextBlock VerticalAlignment='Center' TextTrimming='CharacterEllipsis'><Run Text='$(Esc $a.N)' Foreground='#E4E6EA' FontSize='13.5'/><Run Text='   $sub' Foreground='$subColor' FontSize='12'/></TextBlock>
+    <TextBlock Grid.Column='1' Text='$size' Foreground='#8A909B' FontSize='13' VerticalAlignment='Center' Margin='14,0,18,0'/>
+    <CheckBox x:Name='T' Grid.Column='2' Style='{DynamicResource Toggle}' VerticalAlignment='Center'/>
+  </Grid>
+</Border>
+"@
+        $t = $row.FindName('T'); $t.IsChecked = [bool]$a.On; $t.ToolTip = $a.P
+        $t.Add_Click({ Update-PrepSum })
+        [void]$sync.PrepRows.Add(@{ T = $t; P = $a.P; MB = $a.MB })
+        [void]$sync.PrepHost.Children.Add($row)
+        $n++
+    }
+    Update-PrepSum
+}
+
+function Start-Prep {
+    $sync.BtnPrepScan.IsEnabled = $false
+    $sync.TxtPrepSum.Text = 'Açık programlar okunuyor...'
+    Start-Quiet { Update-Prep }
+}
+
+$sync.BtnPrepScan.Add_Click({ Start-Prep })
+$sync.BtnPrepClose.Add_Click({
+    if ($sync.Busy) { return }
+    $names = @($sync.PrepRows | Where-Object { $_.T.IsChecked } | ForEach-Object { $_.P })
+    if (-not $names.Count) { return }
+    if (-not (Confirm-Action "Seçilen $($names.Count) program kapatılacak. Açık belgesi olan program kaydetmeni isteyecek.`n`nDevam edilsin mi?")) { return }
+    $sync.PrepNames = $names
+    Start-Work { Close-PrepApps $sync.PrepNames }
+})
+$sync.NavTools.Add_Checked({ Start-Prep; Start-StartupScan })
+
+# Açılışta başlayan programlar
+function Show-Startup($List) {
+    $items = @($List)
+    $sync.StartupHost.Children.Clear()
+    $sync.BtnStartupScan.IsEnabled = $true
+    if (-not $items.Count) { $sync.TxtStartupSum.Text = 'Açılışta kendiliğinden başlayan program yok.'; return }
+    $n = 0
+    foreach ($a in $items) {
+        $sub = @($a.Co, $a.Scope) | Where-Object { $_ }
+        $row = New-El @"
+<Border {NS} BorderBrush='#1A1D22' BorderThickness='0,$(if ($n) { 1 } else { 0 }),0,0' Padding='0,9'>
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='Auto'/></Grid.ColumnDefinitions>
+    <TextBlock VerticalAlignment='Center' TextTrimming='CharacterEllipsis'><Run Text='$(Esc $a.N)' Foreground='#E4E6EA' FontSize='13.5'/><Run Text='   $(Esc ($sub -join '  ·  '))' Foreground='#6E7480' FontSize='12'/>$(if ($a.Care) { "<Run Text='   kapatmadan önce düşün' Foreground='#7CC4FF' FontSize='12'/>" })</TextBlock>
+    <CheckBox x:Name='T' Grid.Column='1' Style='{DynamicResource Toggle}' VerticalAlignment='Center' Margin='14,0,0,0'/>
+  </Grid>
+</Border>
+"@
+        $t = $row.FindName('T'); $t.IsChecked = [bool]$a.On; $t.Tag = $a
+        $t.ToolTip = if ($a.Care) { 'Ses, dokunmatik yüzey, antivirüs veya bulut yedekleme gibi bir şeye ait olabilir. Ne olduğunu bilmiyorsan açık bırak.' } else { 'Açık: bilgisayar açılınca başlar' }
+        $t.Add_Click({
+            $a = $this.Tag; $on = [bool]$this.IsChecked
+            try {
+                Set-StartupApp $a.Appr $a.V $on
+                $a.On = $on
+                Set-Status $(if ($on) { "$($a.N) açılışta yeniden başlayacak." } else { "$($a.N) artık açılışta başlamayacak. Programın kendisi silinmedi." })
+            } catch { $this.IsChecked = -not $on; Set-Status "Değiştirilemedi: $($_.Exception.Message)" }
+            Update-StartupSum
+        })
+        [void]$sync.StartupHost.Children.Add($row)
+        $n++
+    }
+    $sync.StartupItems = $items
+    Update-StartupSum
+}
+
+function Update-StartupSum {
+    $on = @($sync.StartupItems | Where-Object { $_.On }).Count
+    $sync.TxtStartupSum.Text = "$on / $(@($sync.StartupItems).Count) program açılışta başlıyor. Değişiklik bir sonraki açılışta geçerli olur."
+}
+
+function Start-StartupScan {
+    $sync.BtnStartupScan.IsEnabled = $false
+    $sync.TxtStartupSum.Text = 'Liste okunuyor...'
+    Start-Quiet { Update-Startup }
+}
+$sync.BtnStartupScan.Add_Click({ Start-StartupScan })
+
+# İnternet ve oyun sunucusu ping testi
+function Show-Net($d) {
+    switch ($d.Phase) {
+        'start' {
+            $sync.NetHost.Children.Clear(); $sync.NetVerdict.Visibility = 'Collapsed'
+            $sync.NetRows = New-Object Collections.ArrayList
+            [void]$sync.NetHost.Children.Add((New-El @"
+<Grid {NS} Margin='0,4,0,2'>
+  <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='90'/><ColumnDefinition Width='100'/><ColumnDefinition Width='70'/></Grid.ColumnDefinitions>
+  <TextBlock Grid.Column='1' Text='PING' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
+  <TextBlock Grid.Column='2' Text='DALGALANMA' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
+  <TextBlock Grid.Column='3' Text='KAYIP' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
+</Grid>
+"@))
+            foreach ($t in @($d.T)) {
+                $row = New-El @"
+<Border {NS} BorderBrush='#1A1D22' BorderThickness='0,1,0,0' Padding='0,10'>
+  <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='90'/><ColumnDefinition Width='100'/><ColumnDefinition Width='70'/></Grid.ColumnDefinitions>
+    <StackPanel>
+      <TextBlock Text='$(Esc $t.N)' Foreground='#E4E6EA' FontSize='13.5'/>
+      <TextBlock Text='$(Esc $t.S)' Foreground='#6E7480' FontSize='11.5' Margin='0,2,0,0' TextTrimming='CharacterEllipsis'/>
+    </StackPanel>
+    <TextBlock x:Name='A' Grid.Column='1' Text='…' FontSize='17' FontWeight='SemiBold' Foreground='#C9CDD4' HorizontalAlignment='Right' VerticalAlignment='Center'/>
+    <TextBlock x:Name='J' Grid.Column='2' Text='' FontSize='13' Foreground='#8A909B' HorizontalAlignment='Right' VerticalAlignment='Center'/>
+    <TextBlock x:Name='L' Grid.Column='3' Text='' FontSize='13' Foreground='#8A909B' HorizontalAlignment='Right' VerticalAlignment='Center'/>
+  </Grid>
+</Border>
+"@
+                [void]$sync.NetRows.Add(@($row.FindName('A'), $row.FindName('J'), $row.FindName('L')))
+                [void]$sync.NetHost.Children.Add($row)
+            }
+        }
+        'tick' {
+            $sync.BtnNetRun.Content = "Ölçülüyor... %$([int](100 * $d.P))"
+            for ($i = 0; $i -lt $sync.NetRows.Count; $i++) {
+                $s = $d.R[$i]; $c = $sync.NetRows[$i]
+                if ($s.Avg -ge 0) { $c[0].Text = "$($s.Avg) ms"; $c[0].Foreground = New-Brush '#F2F3F5' }
+                elseif ($s.N -ge 3) { $c[0].Text = 'cevap yok'; $c[0].Foreground = New-Brush '#F2605A' }
+                $c[1].Text = if ($s.Avg -ge 0) { "±$($s.Jit) ms" } else { '' }
+                $c[1].Foreground = New-Brush $(if ($s.Jit -ge 10) { '#F2605A' } elseif ($s.Jit -ge 5) { '#F2B33A' } else { '#8A909B' })
+                $c[2].Text = "%$($s.Loss)"
+                $c[2].Foreground = New-Brush $(if ($s.Loss -ge 5) { '#F2605A' } elseif ($s.Loss -gt 0) { '#F2B33A' } else { '#B8F23A' })
+            }
+        }
+        'done' {
+            $look = @{ ok = @('#16200C', '#B8F23A'); warn = @('#261F0E', '#F2B33A'); info = @('#0F1C28', '#7CC4FF') }[$d.L]
+            $sync.NetVerdict.Background = New-Brush $look[0]; $sync.TxtNetVerdict.Foreground = New-Brush $look[1]
+            $sync.TxtNetVerdict.Text = $d.M; $sync.NetVerdict.Visibility = 'Visible'
+            $sync.BtnNetRun.Content = 'Tekrar test et'; $sync.BtnNetRun.IsEnabled = $true
+        }
+    }
+}
+$sync.BtnNetRun.Add_Click({
+    $sync.BtnNetRun.IsEnabled = $false; $sync.BtnNetRun.Content = 'Hazırlanıyor...'
+    Start-Quiet { try { Test-Network } catch { Write-Log ('NET HATA: ' + $_); Send-Ui 'net' @{ Phase = 'done'; L = 'warn'; M = "Test tamamlanamadı: $($_.Exception.Message)" } } }
+})
+
 # ── Bilgisayar kontrolü sekmesi ──
 function Start-Health {
     $sync.HealthAt = Get-Date
@@ -3882,7 +4468,7 @@ function Start-Health {
     Start-Anim $sync.HealthSpinRot $FxP.Angle 360 900 0 -Forever
     $sync.HealthSpin.Stroke = New-Brush '#B8F23A'
     $sync.TxtHealthTitle.Text = 'Taranıyor...'
-    $sync.TxtHealthSub.Text = 'RAM, monitör, sürücü, güç planı ve diğer ayarlar kontrol ediliyor'
+    $sync.TxtHealthSub.Text = 'Disk, RAM, monitör, sürücü, güç planı ve diğer ayarlar kontrol ediliyor'
     $sync.BtnHealthScan.IsEnabled = $false
     Start-Anim $sync.HealthHost $FxP.Op 0.35 200
     Start-Quiet { Update-Health }
@@ -3910,8 +4496,10 @@ function Show-Health($List) {
     Stop-Anim $sync.HealthHost $FxP.Op; $sync.HealthHost.Opacity = 1
     $look = @{ ok = @('#16200C', '#B8F23A', '&#xE73E;'); warn = @('#261F0E', '#F2B33A', '&#xE7BA;'); info = @('#0F1C28', '#7CC4FF', '&#xE946;') }
     $n = 0
+    # En çok fark yaratan sorun en üstte görünsün (donanım darboğazları önce, küçük ayarlar sonra)
+    $rank = @('hdd', 'ramgb', 'numproc', 'hz', 'xmp', 'dual', 'disk', 'opt', 'devs', 'drv', 'amdchip', 'power', 'startup', 'gm', 'mouse', 'uptime')
     foreach ($s in 'warn', 'info', 'ok') {
-        foreach ($c in @($items | Where-Object { $_.S -eq $s })) {
+        foreach ($c in @($items | Where-Object { $_.S -eq $s } | Sort-Object { $ix = [Array]::IndexOf($rank, $_.K); if ($ix -lt 0) { 99 } else { $ix } })) {
             $l = $look[$s]
             $btn = if ($c.A) { "<Button x:Name='Go' Grid.Column='2' Style='{DynamicResource Ghost}' Content='$(Esc $c.A)' VerticalAlignment='Center' Margin='14,0,0,0'/>" } else { '' }
             $card = New-El @"
