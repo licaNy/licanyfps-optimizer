@@ -3,6 +3,16 @@
 Windows'u tek tıkla oyuna hazırlayan **ücretsiz** optimizasyon aracı.
 Daha fazlası mı lazım? Bilgisayarına özel tam optimizasyon için 👉 [licanyfps.com](https://licanyfps.com)
 
+🇬🇧 **English version available** — [see below](#-english)
+
+## 🆕 v1.1'de neler yeni?
+
+- **İngilizce sürüm:** sağ üstteki **English / Türkçe** düğmesiyle dil değişir, seçimin hatırlanır.
+- **Canlı grafikler:** Ekran Kartı sekmesinde sıcaklık, kullanım, saat, bellek, güç ve fanın son 1 dakikası çizgi grafikle görünür.
+- **İnternet testi grafiği:** her sunucu için son 20 ping çubuk olarak gösterilir; paket kaybı kırmızı, ani yükselmeler turuncu.
+- **Sistem sekmesi:** bellek ve disk doluluğu çubukla görünür.
+- **Sürüm numarası:** sol üstte logonun altında yazar (v1.1).
+
 ## 🚀 Nasıl açılır?
 
 Kurulum yok, dosya indirme yok:
@@ -66,3 +76,32 @@ Yapılan her değişikliğin eski değeri `C:\ProgramData\LicanyFPS\state.json` 
 ## Gereksinimler
 
 Windows 10 veya Windows 11 (64 bit)
+
+Program Türkçe ve İngilizce kullanılabilir; sağ üstteki **English / Türkçe** düğmesiyle dil değişir ve seçimin hatırlanır.
+
+---
+
+## 🇬🇧 English
+
+A **free** tool that gets Windows ready for gaming in one click. Need more? For a full optimization tailored to your PC 👉 [licanyfps.com](https://licanyfps.com)
+
+**How to open it** (no install, no download):
+
+1. Press **Win + R**, type `powershell` and press **Enter**.
+2. Paste this line and press **Enter**:
+
+```powershell
+irm https://raw.githubusercontent.com/licaNy/licanyfps-optimizer/main/licany-en.ps1 | iex
+```
+
+3. Click **Yes** on the permission prompt. The program opens, always the latest version.
+
+**New in v1.1:** English version, live graphs on the Graphics Card tab, a ping graph in the internet test, usage bars on the System tab, and the version number is shown under the logo.
+
+**What it does:** Gaming / Gaming + Work modes (turns off unneeded services, applies performance settings), a PC check-up that finds what really slows your PC down, latency and internet tests, driver finder, one-click program installer, graphics card live monitor with an NVIDIA settings guide, startup program manager and cleanup tools.
+
+**Is it safe?** It creates a restore point first and backs up every change; **"Undo all"** restores everything exactly. It never touches Windows Defender, core isolation or Microsoft Edge, so anti-cheats work fine. The whole code is in this repository for anyone to read.
+
+You can switch between English and Turkish with the **English / Türkçe** button at the top right; your choice is remembered.
+
+Requires Windows 10 or Windows 11 (64-bit).
