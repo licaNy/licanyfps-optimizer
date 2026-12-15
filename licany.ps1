@@ -90,7 +90,7 @@ $Core = {
     $SvcRoot   = 'HKLM:\SYSTEM\CurrentControlSet\Services'
     $WU        = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     $AU        = "$WU\AU"
-    $TweakBlob = 'TgsyI19fLt6b4wbQgpSRyCrAaDm/e1p/l5aILZSZiAyzIhK6pkKINFTAdEtASmePlfNRqj7DrBUJ5cedLQDNNg1JyemWTTHoJgkW9soZGBdo8WZymhJMSQ4i01smOZhXm+gSV8q4837NMUFMhPz+LBZcdqgTX9h4w6ATtcVtmC2oL0fDJWW7ZgurE33rjSxgKUCC8+/6OtJXdsCQbFmjzZsp80Yl8tnKCAXXCMhlxLJONFl9uIKcmpMbZL+fTDjczD3dCikFM13AiDQmiYEIVEjX2Y5Whhtq+1HyKtGIRn2PCNtskFwlkaNnXQ6sLY5/EYDEv7wMTbt+tNd01MJbo/UxeTlt2qcUDYQ/TJedeNxrWnbnSm4e9qMQJPyzvf9rEqFDN8o/lCsUq+RAfQAWwAMUZzKiveApPeFSqp1VbdQl0AvIApH92NhCt8aXMyhh+cWLJFyovAIe8bRPbPN/2gmUyuKHoUiB1a75BtzCtiLMHq9cZb/aA+jptQnDhwq075Yt5S+WAjTSu6mX+nymvJSyijTrWc8k4BJ1rSAHGTekLAuRcvBG61n0qjoQfh3G7S/LYKwcKBS0MMkcVoCDnNnZ4ybVAfILB/Ed+LPcaaxJ6n3Uvsn4zM75b8PCi+f0WxCThDH5MIxBHBqZNDcS/JVC3U/5OjTX0uWUooutq29DehZ9rD7piKD94wNxsFVFOn4vcyoP99KKm5vIBskixzsU9kQXq+EWL2vo9/2rtdYDvCsFuj3Wh2IcrxfewXAsKzMeFrr0zmDXRpli3eUBDAyCL0k2gXfPz1Jv/xz8OJJX91zfrp+CyV7At1utP340l7RgcMCp3pPAFoeoJ7LKwU8TCseuhL+J5s80Rer4e+yoGrlA21AhVB9rgf9ktmDQccEBgSw2giFZvnFQ4KQ4JBVk7Bp5LzFQ3clUNBFzZ6kY2NnAtuevmHiSsXzO5LZkNAcUi9NGssNsT3pgaf5GCDI8Rx8nqSxWLFYnEF0rhjzsfdAtP68fndSiuccp+zwGZPJ9N9SB+RRSGMjhk5dmqJ46i68+viS6zk4lcra3OvBj4ja+FcKaZs+HFRwQdeLaDBKYx4Jel8897DtRlpBIhGWUaExamGbeV/NZvOzKRe81gpriGrC7GQPyW419fJkxyNVY6dtDioy1SzeQE2nlcWqugG19r5EV5DD+mVP+7ze6V8/Do7SfLHxu9q1Bl3lJ2zrR9ng+q24xj/XM06IwOw75I2VEzRn+gJlxZzTqr+TUiGL8Pc4ZTH6qArezSJ0CgfH9kZX8hTnrp1Z3R3oKlbVLUD4eNKrDwOMsyOGER3ptxUFHqrvA+APE2gdVbggZ5CClya86VUSWrydIv+94jt71UfzoYKyZXHgSIM2uEs0VsAem83WvN1D7ZopXpkGR45pYY8pxNJj7C8BfuTXPNsz+ar22fxwF7kt7IQM+N9JUl1HHqKBgTgybikyNkgXAssAXiHD0cJjMdn89N4vz65vXqtCETOECSlVDi4Ql2Geksf/SAjCPUYtp3I9dhIQT8s4JP7whmdRegHBP1Vejsl9nHIyeyfDWopIy+ornPAFzIE9EtQ0EZot7wv8ITHufJZC0OICm9bGvcEAM9si7326tcCxOhrtA/Gj4qUJ91iyUc6C89whJgPPKCe+10fPMnYN9HB52v//PKp1LHAxrNWaj4YH5tmyzUYCz2ChaPlUAbKD5/5RFCY5+W/j9dbGA9DJ+06W5V2MXEj4xZXq8PDg/AUQdd3A52C6Ztd9scfJe6Vwtzi8PiebMRVrwbs2FWwQLNCaI58Pc4bjAdv/peR4K2X//kteOi4AWUqWSpCiskzc0MTqkq4ApmoXHKF7kmDJQLTwH08+yR+J9o+D/V78LdzmV6TzQcEaKwjiXFkAABmRBykNdzE/ewNL2FG/CsuQWh4odjMUOqSjxwAphkj2vuzlYCnro2aXi5tu3D0bzZk/82j7aqI1H/Vth4lXZPi03acHlSWA3r7cbBqxyGQzAHgJiIvrleuScdatwtaJAhjAKFg/Qprx4trMrlGI594HwlR8+Ikb2lo/65SGTW9ZlGYQKhnCOlOU6I1bn2KwRtrPTJwabWtFP3XkFIs/8ocoGPjXebPoQR8/7XGLbPDKzkgZi3jT9YPSPDOVE0ubK73cl1XhuklXxlpfMArcd'
+    $TweakBlob = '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'
 
     $WuUx      = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'
 
@@ -2855,7 +2855,7 @@ $sync.CoreText = $Core.ToString()
 
                 <Grid x:Name="TitleBar" Background="Transparent" Height="46">
                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,12,0">
-                        <Button x:Name="BtnLang" Style="{StaticResource TitleBtn}" Width="Auto" Padding="0" Margin="0,0,6,0" FontFamily="Segoe UI" FontSize="12" Cursor="Hand"/>
+                        <Button x:Name="BtnLang" Style="{StaticResource TitleBtn}" Width="Auto" Padding="0" Margin="0,0,10,0" FontFamily="Segoe UI" FontSize="12" Cursor="Hand"/>
                         <Button x:Name="BtnMin" Style="{StaticResource TitleBtn}" Content="&#xE921;"/>
                         <Button x:Name="BtnClose" Style="{StaticResource TitleBtn}" Content="&#xE8BB;"/>
                     </StackPanel>
@@ -5246,14 +5246,32 @@ $sync.BtnMin.Add_Click({ $window.WindowState = 'Minimized' })
 # Dil düğmesi: diğer dilin adını gösterir; tıklayınca seçimi kaydedip o sürümü bu pencerenin üstünde, aynı sekmede açar,
 # yeni pencere hazır olunca bu pencereyi kapatır (kullanıcı sadece yazıların değiştiğini görür)
 $sync.LangOther = if ($LicanyLang -eq 'tr') { 'en' } else { 'tr' }
-$langTb = New-Object Windows.Controls.TextBlock -Property @{ Margin = '12,0'; VerticalAlignment = 'Center' }
-$langIco = New-Object Windows.Documents.Run ([string][char]0xE774)
-$langIco.FontFamily = $window.FindResource('Icons'); $langIco.BaselineAlignment = 'Center'
-$langTb.Inlines.Add($langIco)
-$langTb.Inlines.Add((New-Object Windows.Documents.Run $(if ($sync.LangOther -eq 'en') { '  English' } else { '  Türkçe' })))
-$sync.BtnLang.Content = $langTb
+# Görünüm: [🌐  Türkçe | English] — etkin dil lime dolu, diğerine tıklayınca dil değişir
+$langPill = New-Object Windows.Controls.Border -Property @{ CornerRadius = '9'; Padding = '3'; BorderThickness = '1'; VerticalAlignment = 'Center' }
+$langPill.Background = New-Brush '#15181D'; $langPill.BorderBrush = New-Brush '#2A2E36'
+$langRow = New-Object Windows.Controls.StackPanel -Property @{ Orientation = 'Horizontal' }
+$sync.LangSegs = New-Object Collections.ArrayList
+$langIco = New-Object Windows.Controls.TextBlock -Property @{ Text = [string][char]0xE774; FontSize = 13; Margin = '8,0,7,0'; VerticalAlignment = 'Center' }
+$langIco.FontFamily = $window.FindResource('Icons'); $langIco.Foreground = New-Brush '#8A909B'
+[void]$langRow.Children.Add($langIco)
+foreach ($lg in @(@('tr', 'Türkçe'), @('en', 'English'))) {
+    $on = $lg[0] -eq $LicanyLang
+    $seg = New-Object Windows.Controls.Border -Property @{ CornerRadius = '6'; Padding = '12,4' }
+    $txt = New-Object Windows.Controls.TextBlock -Property @{ Text = $lg[1]; FontSize = 12.5; FontWeight = 'SemiBold'; FontFamily = 'Segoe UI' }
+    if ($on) { $seg.Background = New-Brush '#B8F23A'; $txt.Foreground = New-Brush '#0B0C0F' } else { $txt.Foreground = New-Brush '#C9CDD4' }
+    $seg.Tag = $lg[0]; $seg.Child = $txt; [void]$langRow.Children.Add($seg); [void]$sync.LangSegs.Add($seg)
+}
+$langPill.Child = $langRow
+$sync.BtnLang.Content = $langPill
 $sync.BtnLang.ToolTip = if ($sync.LangOther -eq 'en') { 'Switch to English' } else { 'Türkçeye geç' }
 $sync.BtnLang.Add_Click({
+    # Zaten seçili olan dilin kutusuna tıklandıysa hiçbir şey yapma (sadece diğer dile tıklamak değiştirir)
+    try {
+        foreach ($sg in $sync.LangSegs) {
+            $pt = [Windows.Input.Mouse]::GetPosition($sg)
+            if ($pt.X -ge 0 -and $pt.Y -ge 0 -and $pt.X -le $sg.ActualWidth -and $pt.Y -le $sg.ActualHeight -and $sg.Tag -eq $LicanyLang) { return }
+        }
+    } catch { }
     if ($sync.Busy) { Set-Status $(if ($LicanyLang -eq 'tr') { 'Önce devam eden işin bitmesini bekle.' } else { 'Wait for the current task to finish first.' }); return }
     if ($sync.LangTimer) { return }   # geçiş zaten sürüyor
     try {
