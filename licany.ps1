@@ -11,7 +11,19 @@
 
 # Tek satırlık komutun indirdiği adres: GitHub reposunun ana klasöründeki licany.ps1
 # (raw.githubusercontent.com dosyayı UTF-8 metin olarak verir; Türkçe karakterler bozulmaz)
-$LicanyUrl = 'https://raw.githubusercontent.com/licaNy/licanyfps-optimizer/main/licany.ps1'
+# Dil: build.ps1 İngilizce sürümde (licany-en.ps1) bunu 'en' yapar. Kullanıcının seçimi %ProgramData%\LicanyFPS\lang.txt dosyasında durur.
+$LicanyLang = 'tr'
+$LicanyUrls = @{ tr = 'https://raw.githubusercontent.com/licaNy/licanyfps-optimizer/main/licany.ps1'; en = 'https://raw.githubusercontent.com/licaNy/licanyfps-optimizer/main/licany-en.ps1' }
+$LicanyUrl = $LicanyUrls[$LicanyLang]
+# İngilizce sürümde sayı/büyük harf biçimi İngilizce olsun (2,700 MHz · 4.4 GB · "COMMUNICATION"); arka plan iş parçacıkları da bunu alır
+if ($LicanyLang -ne 'tr') {
+    $ci = [Globalization.CultureInfo]::GetCultureInfo('en-US')
+    [Globalization.CultureInfo]::DefaultThreadCurrentCulture = $ci; [Globalization.CultureInfo]::DefaultThreadCurrentUICulture = $ci
+    [Threading.Thread]::CurrentThread.CurrentCulture = $ci; [Threading.Thread]::CurrentThread.CurrentUICulture = $ci
+}
+$LicanyLangFile = Join-Path (Join-Path $env:ProgramData 'LicanyFPS') 'lang.txt'
+# Dil değişiminde eski pencerenin konumu ve açık sekmesi yeni pencereye bu dosyayla devredilir
+$LicanyHandoffFile = Join-Path (Split-Path $LicanyLangFile -Parent) 'lang-handoff.txt'
 
 # ───────────── Yönetici + STA ─────────────
 $principal = [Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()
@@ -39,6 +51,32 @@ if (-not $isAdmin -or -not $isSta) {
     return
 }
 
+# Kullanıcı diğer dili seçtiyse o sürümü aç (yan yana dosya varsa onu, yoksa GitHub'dakini)
+# Dosya yolu burada saklanır: düğme tıklamasından çağrılan fonksiyonda $PSCommandPath boş geliyor
+$LicanyScriptPath = $PSCommandPath
+function Start-LicanyLang([string]$Lang, [switch]$NewProcess) {
+    $other = $null
+    if ($LicanyScriptPath) {
+        $f = Join-Path (Split-Path $LicanyScriptPath -Parent) $(if ($Lang -eq 'en') { 'licany-en.ps1' } else { 'licany.ps1' })
+        if (Test-Path -LiteralPath $f) { $other = $f }
+    }
+    if ($NewProcess) {
+        $cmd = if ($other) { "& '$($other.Replace("'", "''"))'" } else { "irm '$($LicanyUrls[$Lang])' | iex" }
+        Start-Process powershell.exe -WindowStyle Hidden -ArgumentList "-NoProfile -ExecutionPolicy Bypass -STA -WindowStyle Hidden -Command `"`$env:LICANY_CHILD='1'; $cmd`""
+        return
+    }
+    if ($other) { & $other } else { Invoke-Expression (Invoke-RestMethod $LicanyUrls[$Lang]) }
+}
+if ($env:LICANY_LANGDONE -ne '1') {
+    $prefLang = try { ([IO.File]::ReadAllText($LicanyLangFile)).Trim() } catch { '' }
+    if ($prefLang -in 'tr', 'en' -and $prefLang -ne $LicanyLang) {
+        $env:LICANY_LANGDONE = '1'
+        try { Start-LicanyLang $prefLang } catch { $prefLang = $null }
+        $env:LICANY_LANGDONE = $null
+        if ($prefLang) { return }
+    }
+}
+
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
 
 $sync = [hashtable]::Synchronized(@{})
@@ -52,7 +90,7 @@ $Core = {
     $SvcRoot   = 'HKLM:\SYSTEM\CurrentControlSet\Services'
     $WU        = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     $AU        = "$WU\AU"
-    $TweakBlob = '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'
+    $TweakBlob = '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'
 
     $WuUx      = 'HKLM:\SOFTWARE\Microsoft\WindowsUpdate\UX\Settings'
 
@@ -1633,7 +1671,7 @@ public static class LicanyNative {
                 if ($speed) { $sub += "$speed MT/s" }
             }
             $sub += "%$($m.dwMemoryLoad) kullanımda"
-            $i.Ram = @(('{0:N0} GB' -f [Math]::Round($m.ullTotalPhys / 1GB)), ($sub -join '  ·  '))
+            $i.Ram = @(('{0:N0} GB' -f [Math]::Round($m.ullTotalPhys / 1GB)), ($sub -join '  ·  '), [double]$m.dwMemoryLoad)
         } catch { $i.Ram = @('-', '') }
 
         try {
@@ -1649,7 +1687,7 @@ public static class LicanyNative {
             $kind = if ($enum.'0' -match 'NVMe') { 'NVMe SSD  ·  ' } elseif ($sp -eq 0) { 'SSD  ·  ' } elseif ($sp -eq 1) { 'HDD (mekanik disk)  ·  ' } else { '' }
             $sub = '{0}{1} {2:N0} GB, {3:N0} GB boş' -f $kind, $env:SystemDrive, ($sys.TotalSize / 1GB), ($sys.AvailableFreeSpace / 1GB)
             if ($enum.Count -gt 1) { $sub += "  ·  +$($enum.Count - 1) disk" }
-            $i.Disk = @($(if ($name) { $name } else { 'Sistem diski' }), $sub)
+            $i.Disk = @($(if ($name) { $name } else { 'Sistem diski' }), $sub, (100 * (1 - $sys.AvailableFreeSpace / $sys.TotalSize)))
         } catch { $i.Disk = @('-', '') }
 
         try {
@@ -1788,12 +1826,7 @@ public static class LicanyNative {
             }
         } catch { }
 
-        # 7) Windows Oyun Modu
-        try {
-            $gm = Read-RegValue 'HKCU:\Software\Microsoft\GameBar' 'AutoGameModeEnabled'
-            if ($gm -and "$($gm.Value)" -eq '0') { & $add 'gm' 'Windows Oyun Modu' 'warn' 'Kapalı' 'Oyun Modu açıkken Windows oyun sırasında güncelleme kurmaz ve işlemciyi oyuna öncelikli verir.' 'Aç' 'gamemode' }
-            else { & $add 'gm' 'Windows Oyun Modu' 'ok' 'Açık' 'Oyun sırasında Windows arka plan işlerini geri planda tutar.' }
-        } catch { }
+        # (Windows Oyun Modu burada gösterilmez: Oyun modu onu sessizce kapatır, tweaks\10-gamebar.reg)
 
         # 8) Fare ivmesi
         try {
@@ -1888,11 +1921,6 @@ public static class LicanyNative {
         Set-Status 'İşlemci çekirdek sınırı kaldırıldı. Etkisi için bilgisayarı yeniden başlat.'
     }
 
-    function Enable-GameMode {
-        Set-Status 'Windows Oyun Modu açılıyor...'
-        Write-RegValue 'HKCU:\Software\Microsoft\GameBar' 'AutoGameModeEnabled' 'DWord' 1
-        Set-Status 'Windows Oyun Modu açıldı.'
-    }
 
     # ── Oyuna girmeden önce: açık programlar (Windows'un kendi dosyaları ve bu program listelenmez) ──
     $PrepKeep = @('Discord', 'Steam', 'steamwebhelper', 'EpicGamesLauncher', 'EpicWebHelper', 'Battle.net', 'Agent', 'RiotClientServices', 'RiotClientUx',
@@ -1999,7 +2027,8 @@ public static class LicanyNative {
                 $pings[$i].Dispose()
             }
             $stats = @(for ($i = 0; $i -lt $targets.Count; $i++) { Get-PingStats $res[$i] })
-            Send-Ui 'net' @{ Phase = 'tick'; R = $stats; P = ($r + 1) / $rounds }
+            $vals = @(); for ($i = 0; $i -lt $targets.Count; $i++) { $vals += , @($res[$i]) }
+            Send-Ui 'net' @{ Phase = 'tick'; R = $stats; V = $vals; P = ($r + 1) / $rounds }
             $left = 220 - ((Get-Date) - $t0).TotalMilliseconds
             if ($left -gt 0) { Start-Sleep -Milliseconds ([int]$left) }
         }
@@ -2769,7 +2798,7 @@ $sync.CoreText = $Core.ToString()
                         </Border>
                         <StackPanel Margin="12,0,0,0" VerticalAlignment="Center">
                             <TextBlock FontSize="15" FontWeight="Bold"><Run Text="LICANY"/><Run Text="FPS" Foreground="#B8F23A"/></TextBlock>
-                            <TextBlock Text="Optimizer" Foreground="#6E7480" FontSize="11"/>
+                            <TextBlock Foreground="#6E7480" FontSize="11"><Run Text="Optimizer"/><Run Text="  v1.1" Foreground="#4A4F58"/></TextBlock><!-- sürüm: her yayında artır -->
                         </StackPanel>
                     </StackPanel>
 
@@ -2826,6 +2855,7 @@ $sync.CoreText = $Core.ToString()
 
                 <Grid x:Name="TitleBar" Background="Transparent" Height="46">
                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,12,0">
+                        <Button x:Name="BtnLang" Style="{StaticResource TitleBtn}" Width="Auto" Padding="0" Margin="0,0,6,0" FontFamily="Segoe UI" FontSize="12" Cursor="Hand"/>
                         <Button x:Name="BtnMin" Style="{StaticResource TitleBtn}" Content="&#xE921;"/>
                         <Button x:Name="BtnClose" Style="{StaticResource TitleBtn}" Content="&#xE8BB;"/>
                     </StackPanel>
@@ -3655,7 +3685,7 @@ $sync.CoreText = $Core.ToString()
 
 $window = [Windows.Markup.XamlReader]::Load((New-Object System.Xml.XmlNodeReader $xaml))
 $sync.Window = $window
-foreach ($n in 'TitleBar', 'LogoBar', 'BtnMin', 'BtnClose', 'TxtRunning', 'TxtBaseline', 'BtnGaming', 'BtnWork', 'BtnWuDefault', 'BtnWuSecurity',
+foreach ($n in 'TitleBar', 'LogoBar', 'BtnLang', 'BtnMin','BtnClose', 'TxtRunning', 'TxtBaseline', 'BtnGaming', 'BtnWork', 'BtnWuDefault', 'BtnWuSecurity',
                'BtnWuOff', 'TxtWuDesc', 'ChkRestore', 'TxtStatus', 'Progress', 'BtnSite', 'BtnRestart', 'BtnDefault', 'BtnApply',
                'TxtWuNow', 'TxtGamingInfo', 'TxtWorkInfo', 'NavOptimize', 'NavApps', 'NavTweaks', 'NavTools', 'NavSystem',
                'PageOptimize', 'PageApps', 'PageTweaks', 'PageTools', 'PageSystem', 'AppsHost', 'TxtAppCount', 'BtnAppsClear', 'BtnInstall',
@@ -3926,7 +3956,18 @@ function Apply-Ui($Item) {
             $sync.TxtPower.Text = $d.Plan
             & $sync.RefreshSel
         }
-        'sys' { foreach ($k in $d.Keys) { if ($sync.SysCards[$k]) { $sync.SysCards[$k][0].Text = $d[$k][0]; $sync.SysCards[$k][1].Text = $d[$k][1] } } }
+        'sys' {
+            foreach ($k in $d.Keys) {
+                $c = $sync.SysCards[$k]; if (-not $c) { continue }
+                $c[0].Text = $d[$k][0]; $c[1].Text = $d[$k][1]
+                # 3. değer varsa doluluk çubuğu (yüzde): %90 üstü kırmızı, %75 üstü turuncu
+                if ($d[$k].Count -ge 3 -and $null -ne $d[$k][2]) {
+                    $v = [double]$d[$k][2]; $c[2].Visibility = 'Visible'
+                    $c[2].Foreground = New-Brush $(if ($v -ge 90) { '#F2605A' } elseif ($v -ge 75) { '#F2B33A' } else { '#B8F23A' })
+                    Start-Anim $c[2] ([Windows.Controls.Primitives.RangeBase]::ValueProperty) $v 700 -Ease Out
+                }
+            }
+        }
         'apps' {
             foreach ($c in $sync.AppChips) {
                 $on = $d -contains [string]$c.Tag
@@ -3952,6 +3993,19 @@ function Apply-Ui($Item) {
                 $c = $sync.GpuLiveTiles[$k]
                 if (-not $c) { continue }
                 $c[0].Text = $d.T[$k][0]; $c[1].Text = $d.T[$k][1]; $c[2].Value = [double]$d.T[$k][2]; $c[2].Foreground = $d.T[$k][3]
+                # Çizgi grafik: değer okunamıyorsa ('—') grafik boş kalır
+                $h = $c[6]
+                if ($d.T[$k][0] -ne '—') { [void]$h.Add([Math]::Max(0, [Math]::Min(100, [double]$d.T[$k][2]))); while ($h.Count -gt 40) { $h.RemoveAt(0) } }
+                if ($h.Count -ge 2) {
+                    $gw = 108.0; $gh = 38.0; $step = $gw / 39; $x0 = $gw - ($h.Count - 1) * $step
+                    $pts = New-Object Windows.Media.PointCollection
+                    for ($i = 0; $i -lt $h.Count; $i++) { $pts.Add((New-Object Windows.Point ($x0 + $i * $step), ($gh - 3 - $h[$i] / 100 * ($gh - 8)))) }
+                    $fill = $pts.Clone(); $fill.Add((New-Object Windows.Point $gw, $gh)); $fill.Add((New-Object Windows.Point $x0, $gh))
+                    $br = New-Brush $d.T[$k][3]
+                    $c[3].Points = $pts; $c[3].Stroke = $br; $c[4].Points = $fill; $c[4].Fill = $br
+                    $last = $pts[$pts.Count - 1]; $c[5].Fill = $br; $c[5].Visibility = 'Visible'
+                    [Windows.Controls.Canvas]::SetLeft($c[5], $last.X - 2.5); [Windows.Controls.Canvas]::SetTop($c[5], $last.Y - 2.5)
+                }
             }
             $sync.GpuLiveTiles.temp[0].Foreground = $d.T.temp[3]
             $sync.TxtLive.Text = "Canlı · $($d.Now)"; $sync.LiveDot.Fill = '#F2605A'
@@ -4410,28 +4464,36 @@ function Show-Net($d) {
             $sync.NetRows = New-Object Collections.ArrayList
             [void]$sync.NetHost.Children.Add((New-El @"
 <Grid {NS} Margin='0,4,0,2'>
-  <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='90'/><ColumnDefinition Width='100'/><ColumnDefinition Width='70'/></Grid.ColumnDefinitions>
-  <TextBlock Grid.Column='1' Text='PING' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
-  <TextBlock Grid.Column='2' Text='DALGALANMA' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
-  <TextBlock Grid.Column='3' Text='KAYIP' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
+  <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='160'/><ColumnDefinition Width='90'/><ColumnDefinition Width='100'/><ColumnDefinition Width='70'/></Grid.ColumnDefinitions>
+  <TextBlock Grid.Column='1' Text='SON 20 PING' Style='{DynamicResource Label}' HorizontalAlignment='Left' Margin='12,0,0,0'/>
+  <TextBlock Grid.Column='2' Text='PING' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
+  <TextBlock Grid.Column='3' Text='DALGALANMA' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
+  <TextBlock Grid.Column='4' Text='KAYIP' Style='{DynamicResource Label}' HorizontalAlignment='Right'/>
 </Grid>
 "@))
             foreach ($t in @($d.T)) {
                 $row = New-El @"
 <Border {NS} BorderBrush='#1A1D22' BorderThickness='0,1,0,0' Padding='0,10'>
   <Grid>
-    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='90'/><ColumnDefinition Width='100'/><ColumnDefinition Width='70'/></Grid.ColumnDefinitions>
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width='160'/><ColumnDefinition Width='90'/><ColumnDefinition Width='100'/><ColumnDefinition Width='70'/></Grid.ColumnDefinitions>
     <StackPanel>
       <TextBlock Text='$(Esc $t.N)' Foreground='#E4E6EA' FontSize='13.5'/>
       <TextBlock Text='$(Esc $t.S)' Foreground='#6E7480' FontSize='11.5' Margin='0,2,0,0' TextTrimming='CharacterEllipsis'/>
     </StackPanel>
-    <TextBlock x:Name='A' Grid.Column='1' Text='…' FontSize='17' FontWeight='SemiBold' Foreground='#C9CDD4' HorizontalAlignment='Right' VerticalAlignment='Center'/>
-    <TextBlock x:Name='J' Grid.Column='2' Text='' FontSize='13' Foreground='#8A909B' HorizontalAlignment='Right' VerticalAlignment='Center'/>
-    <TextBlock x:Name='L' Grid.Column='3' Text='' FontSize='13' Foreground='#8A909B' HorizontalAlignment='Right' VerticalAlignment='Center'/>
+    <Canvas x:Name='G' Grid.Column='1' Width='140' Height='28' HorizontalAlignment='Left' VerticalAlignment='Center' Margin='12,0,0,0'/>
+    <TextBlock x:Name='A' Grid.Column='2' Text='…' FontSize='17' FontWeight='SemiBold' Foreground='#C9CDD4' HorizontalAlignment='Right' VerticalAlignment='Center'/>
+    <TextBlock x:Name='J' Grid.Column='3' Text='' FontSize='13' Foreground='#8A909B' HorizontalAlignment='Right' VerticalAlignment='Center'/>
+    <TextBlock x:Name='L' Grid.Column='4' Text='' FontSize='13' Foreground='#8A909B' HorizontalAlignment='Right' VerticalAlignment='Center'/>
   </Grid>
 </Border>
 "@
-                [void]$sync.NetRows.Add(@($row.FindName('A'), $row.FindName('J'), $row.FindName('L')))
+                # Ping grafiği: 20 çubuk (henüz ölçülmeyenler sönük)
+                $g = $row.FindName('G'); $bars = @()
+                for ($j = 0; $j -lt 20; $j++) {
+                    $rc = New-Object Windows.Shapes.Rectangle; $rc.Width = 5; $rc.Height = 3; $rc.RadiusX = 1.5; $rc.RadiusY = 1.5; $rc.Fill = New-Brush '#23272E'
+                    [Windows.Controls.Canvas]::SetLeft($rc, $j * 7); [Windows.Controls.Canvas]::SetTop($rc, 25); [void]$g.Children.Add($rc); $bars += $rc
+                }
+                [void]$sync.NetRows.Add(@($row.FindName('A'), $row.FindName('J'), $row.FindName('L'), $bars))
                 [void]$sync.NetHost.Children.Add($row)
             }
         }
@@ -4439,12 +4501,27 @@ function Show-Net($d) {
             $sync.BtnNetRun.Content = "Ölçülüyor... %$([int](100 * $d.P))"
             for ($i = 0; $i -lt $sync.NetRows.Count; $i++) {
                 $s = $d.R[$i]; $c = $sync.NetRows[$i]
-                if ($s.Avg -ge 0) { $c[0].Text = "$($s.Avg) ms"; $c[0].Foreground = New-Brush '#F2F3F5' }
+                if ($s.Avg -ge 0) { $c[0].Text = $(if ($s.Avg -lt 1) { '<1 ms' } else { "$($s.Avg) ms" }); $c[0].Foreground = New-Brush '#F2F3F5' }
                 elseif ($s.N -ge 3) { $c[0].Text = 'cevap yok'; $c[0].Foreground = New-Brush '#F2605A' }
                 $c[1].Text = if ($s.Avg -ge 0) { "±$($s.Jit) ms" } else { '' }
                 $c[1].Foreground = New-Brush $(if ($s.Jit -ge 10) { '#F2605A' } elseif ($s.Jit -ge 5) { '#F2B33A' } else { '#8A909B' })
                 $c[2].Text = "%$($s.Loss)"
                 $c[2].Foreground = New-Brush $(if ($s.Loss -ge 5) { '#F2605A' } elseif ($s.Loss -gt 0) { '#F2B33A' } else { '#B8F23A' })
+                # Ping grafiği: yükseklik satırın en yüksek pingine göre; kayıp kırmızı, ani yükselme turuncu
+                if ($d.V) {
+                    $vs = @($d.V[$i]); $okv = @($vs | Where-Object { $_ -ge 0 })
+                    # Ölçek: ortalamanın iki katı (sabit bağlantı yarım boy çubuk, ani yükselmeler göze batar)
+                    $mx = [Math]::Max([Math]::Max(10, 2 * $s.Avg), $(if ($okv.Count) { ($okv | Measure-Object -Maximum).Maximum } else { 10 }))
+                    for ($j = 0; $j -lt [Math]::Min(20, $vs.Count); $j++) {
+                        $rc = $c[3][$j]; $v = $vs[$j]
+                        if ($v -lt 0) { $hh = 26; $col = '#F2605A' }
+                        else {
+                            $hh = 4 + 22 * $v / $mx
+                            $col = if ($s.Avg -ge 0 -and $v -gt $s.Avg * 1.6 -and $v - $s.Avg -gt 8) { '#F2B33A' } else { '#B8F23A' }
+                        }
+                        $rc.Height = $hh; [Windows.Controls.Canvas]::SetTop($rc, 28 - $hh); $rc.Fill = New-Brush $col
+                    }
+                }
             }
         }
         'done' {
@@ -4480,7 +4557,9 @@ function Show-Health($List) {
     $warn = @($items | Where-Object { $_.S -eq 'warn' }).Count
     $info = @($items | Where-Object { $_.S -eq 'info' }).Count
     $total = [Math]::Max(1, $ok + $warn)
-    $color = if ($warn -eq 0) { '#B8F23A' } elseif ($warn -le 3) { '#F2B33A' } else { '#F2605A' }
+    # Renk orana göre: %85 ve üstü yeşil, %55 ve üstü turuncu, altı kırmızı (tek bir uyarı her şeyi kırmızıya çevirmesin)
+    $ratio = $ok / $total
+    $color = if ($warn -eq 0 -or $ratio -ge 0.85) { '#B8F23A' } elseif ($ratio -ge 0.55) { '#F2B33A' } else { '#F2605A' }
 
     Stop-Anim $sync.HealthSpinRot $FxP.Angle; $sync.HealthSpin.Visibility = 'Collapsed'
     $sync.HealthRing.Visibility = 'Visible'; $sync.HealthRing.Stroke = New-Brush $color
@@ -4497,7 +4576,7 @@ function Show-Health($List) {
     $look = @{ ok = @('#16200C', '#B8F23A', '&#xE73E;'); warn = @('#261F0E', '#F2B33A', '&#xE7BA;'); info = @('#0F1C28', '#7CC4FF', '&#xE946;') }
     $n = 0
     # En çok fark yaratan sorun en üstte görünsün (donanım darboğazları önce, küçük ayarlar sonra)
-    $rank = @('hdd', 'ramgb', 'numproc', 'hz', 'xmp', 'dual', 'disk', 'opt', 'devs', 'drv', 'amdchip', 'power', 'startup', 'gm', 'mouse', 'uptime')
+    $rank = @('hdd', 'ramgb', 'numproc', 'hz', 'xmp', 'dual', 'disk', 'opt', 'devs', 'drv', 'amdchip', 'power', 'startup', 'mouse', 'uptime')
     foreach ($s in 'warn', 'info', 'ok') {
         foreach ($c in @($items | Where-Object { $_.S -eq $s } | Sort-Object { $ix = [Array]::IndexOf($rank, $_.K); if ($ix -lt 0) { 99 } else { $ix } })) {
             $l = $look[$s]
@@ -4550,7 +4629,6 @@ function Invoke-HealthAction([string]$Act) {
                 "Bilgisayar bu ayardan sonra açılmazsa BIOS 2-3 denemede kendini eski haline döndürür. Sorun yaşarsan ayarı tekrar kapatman yeterli.",
                 'XMP / EXPO nasıl açılır?', 'OK', 'Information')
         }
-        '^gamemode$' { $sync.HealthRescan = $true; Start-Work { Enable-GameMode } }
         '^numproc$' {
             if (-not (Confirm-Action "Windows'un işlemci çekirdeği sınırı kaldırılacak; yeniden başlattıktan sonra tüm çekirdekler kullanılır.`n`nDevam edilsin mi?")) { return }
             $sync.HealthRescan = $true; Start-Work { Remove-NumProc }
@@ -4926,13 +5004,23 @@ foreach ($x in @(@('temp', 'SICAKLIK', '&#xE9CA;'), @('use', 'KULLANIM', '&#xE9D
       <TextBlock Text='$($x[2])' FontFamily='Segoe Fluent Icons, Segoe MDL2 Assets' FontSize='12' Foreground='#6E7480' VerticalAlignment='Center' Margin='0,0,7,0'/>
       <TextBlock Text='$($x[1])' Foreground='#6E7480' FontSize='11' FontWeight='SemiBold' VerticalAlignment='Center'/>
     </StackPanel>
-    <TextBlock x:Name='V' Text='—' FontSize='22' FontWeight='SemiBold' Foreground='#F2F3F5' Margin='0,6,0,0'/>
-    <TextBlock x:Name='S' Text=' ' Foreground='#7D838F' FontSize='11.5' Margin='0,1,0,8'/>
-    <ProgressBar x:Name='B' Height='4' Minimum='0' Maximum='100' Value='0' Foreground='#B8F23A' Background='#1F2228' BorderThickness='0'/>
+    <Grid Margin='0,6,0,0'>
+      <StackPanel>
+        <TextBlock x:Name='V' Text='—' FontSize='22' FontWeight='SemiBold' Foreground='#F2F3F5'/>
+        <TextBlock x:Name='S' Text=' ' Foreground='#7D838F' FontSize='11.5' Margin='0,1,0,0'/>
+      </StackPanel>
+      <!-- Son 1 dakikanın grafiği (40 ölçüm) -->
+      <Canvas x:Name='G' Width='112' Height='38' HorizontalAlignment='Right' VerticalAlignment='Bottom' ClipToBounds='True' Margin='0,0,0,2'>
+        <Polygon x:Name='GF' Opacity='0.16'/>
+        <Polyline x:Name='GL' StrokeThickness='1.6' StrokeLineJoin='Round' Opacity='0.9'/>
+        <Ellipse x:Name='GD' Width='5' Height='5' Visibility='Collapsed'/>
+      </Canvas>
+    </Grid>
+    <ProgressBar x:Name='B' Height='4' Minimum='0' Maximum='100' Value='0' Foreground='#B8F23A' Background='#1F2228' BorderThickness='0' Margin='0,10,0,0'/>
   </StackPanel>
 </Border>
 "@
-    $sync.GpuLiveTiles[$x[0]] = @($tile.FindName('V'), $tile.FindName('S'), $tile.FindName('B'))
+    $sync.GpuLiveTiles[$x[0]] = @($tile.FindName('V'), $tile.FindName('S'), $tile.FindName('B'), $tile.FindName('GL'), $tile.FindName('GF'), $tile.FindName('GD'), (New-Object Collections.ArrayList))
     [void]$sync.GpuLiveHost.Children.Add($tile)
 }
 $sync.BtnNvcp.Add_Click({
@@ -5139,11 +5227,13 @@ foreach ($s in $SysItems) {
       <TextBlock Text='$($s[2])' Foreground='#6E7480' FontSize='11' FontWeight='SemiBold'/>
       <TextBlock x:Name='V' Text='Yükleniyor...' FontSize='14.5' FontWeight='SemiBold' Foreground='#F2F3F5' Margin='0,4,0,0' TextTrimming='CharacterEllipsis'/>
       <TextBlock x:Name='S' Foreground='#7D838F' FontSize='12' Margin='0,3,0,0' TextTrimming='CharacterEllipsis'/>
+      <!-- Bellek ve depolama: doluluk çubuğu -->
+      <ProgressBar x:Name='B' Height='4' Minimum='0' Maximum='100' Value='0' Foreground='#B8F23A' Background='#1F2228' BorderThickness='0' Margin='0,10,0,0' Visibility='Collapsed'/>
     </StackPanel>
   </Grid>
 </Border>
 "@
-    $sync.SysCards[$s[0]] = @($card.FindName('V'), $card.FindName('S'))
+    $sync.SysCards[$s[0]] = @($card.FindName('V'), $card.FindName('S'), $card.FindName('B'))
     [void]$sync.SysHost.Children.Add($card)
 }
 $sync.BtnUltimate.Add_Click({ $sync.PendingTool = 'ultimate'; Start-Work { Invoke-Tool $sync.PendingTool } })
@@ -5153,13 +5243,75 @@ $sync.BtnBalanced.Add_Click({ $sync.PendingTool = 'balanced'; Start-Work { Invok
 $sync.TitleBar.Add_MouseLeftButtonDown({ $window.DragMove() })
 $sync.LogoBar.Add_MouseLeftButtonDown({ $window.DragMove() })
 $sync.BtnMin.Add_Click({ $window.WindowState = 'Minimized' })
+# Dil düğmesi: diğer dilin adını gösterir; tıklayınca seçimi kaydedip o sürümü bu pencerenin üstünde, aynı sekmede açar,
+# yeni pencere hazır olunca bu pencereyi kapatır (kullanıcı sadece yazıların değiştiğini görür)
+$sync.LangOther = if ($LicanyLang -eq 'tr') { 'en' } else { 'tr' }
+$langTb = New-Object Windows.Controls.TextBlock -Property @{ Margin = '12,0'; VerticalAlignment = 'Center' }
+$langIco = New-Object Windows.Documents.Run ([string][char]0xE774)
+$langIco.FontFamily = $window.FindResource('Icons'); $langIco.BaselineAlignment = 'Center'
+$langTb.Inlines.Add($langIco)
+$langTb.Inlines.Add((New-Object Windows.Documents.Run $(if ($sync.LangOther -eq 'en') { '  English' } else { '  Türkçe' })))
+$sync.BtnLang.Content = $langTb
+$sync.BtnLang.ToolTip = if ($sync.LangOther -eq 'en') { 'Switch to English' } else { 'Türkçeye geç' }
+$sync.BtnLang.Add_Click({
+    if ($sync.Busy) { Set-Status $(if ($LicanyLang -eq 'tr') { 'Önce devam eden işin bitmesini bekle.' } else { 'Wait for the current task to finish first.' }); return }
+    if ($sync.LangTimer) { return }   # geçiş zaten sürüyor
+    try {
+        $dir = Split-Path $LicanyLangFile -Parent
+        if (-not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir | Out-Null }
+        [IO.File]::WriteAllText($LicanyLangFile, $sync.LangOther)
+        # Yeni dildeki pencere bu pencerenin tam üstünde, aynı sekmede açılsın: konum ve sekme devir dosyasına yazılır
+        $nav = @($sync.Pages.Keys | Where-Object { $sync[$_].IsChecked } | Select-Object -First 1)[0]
+        [IO.File]::WriteAllText($LicanyHandoffFile, ('{0};{1};{2}' -f [int]$window.Left, [int]$window.Top, $nav))
+        # Yeni pencere hazır olunca bu işaret kurulur; bu pencere ancak o zaman kapanır (ekranda sadece yazılar değişir)
+        $sync.LangReady = New-Object Threading.EventWaitHandle($false, [Threading.EventResetMode]::ManualReset, 'Local\LicanyFPS_LangReady')
+        [void]$sync.LangReady.Reset()
+        # Yeni açılacak pencerenin öne geçmesine izin ver (yoksa Windows onu bu pencerenin arkasında tutar)
+        try {
+            if (-not ('LicanyWin.Fg' -as [type])) { Add-Type -Name Fg -Namespace LicanyWin -MemberDefinition '[DllImport("user32.dll")] public static extern bool AllowSetForegroundWindow(int p);' }
+            [void][LicanyWin.Fg]::AllowSetForegroundWindow(-1)
+        } catch { }
+        Start-LicanyLang $sync.LangOther -NewProcess
+        $sync.BtnLang.IsEnabled = $false
+        Set-Status $(if ($sync.LangOther -eq 'en') { 'Switching to English...' } else { 'Türkçeye geçiliyor...' })
+        $sync.LangT0 = Get-Date
+        $sync.LangTimer = New-Object Windows.Threading.DispatcherTimer
+        $sync.LangTimer.Interval = [TimeSpan]::FromMilliseconds(100)
+        $sync.LangTimer.Add_Tick({
+            if ($sync.LangReady.WaitOne(0)) { $sync.LangTimer.Stop(); $window.Close(); return }
+            # İnternetten indirme vb. çok uzarsa vazgeç; bu pencere açık kalır
+            if (((Get-Date) - $sync.LangT0).TotalSeconds -gt 45) {
+                $sync.LangTimer.Stop(); $sync.LangTimer = $null; $sync.BtnLang.IsEnabled = $true
+                Set-Status $(if ($LicanyLang -eq 'tr') { 'Dil değiştirilemedi; internet bağlantını kontrol edip tekrar dene.' } else { "Couldn't switch language; check your internet connection and try again." })
+            }
+        })
+        $sync.LangTimer.Start()
+    } catch { $sync.LangTimer = $null; $sync.BtnLang.IsEnabled = $true; Set-Status ('Dil değiştirilemedi / Couldn''t switch language: ' + $_.Exception.Message) }
+})
 $sync.BtnClose.Add_Click({ $window.Close() })
 $sync.BtnSite.Add_Click({ Start-Process explorer.exe 'https://licanyfps.com' })
 $sync.BtnRestart.Add_Click({
     if (Confirm-Action 'Bilgisayar şimdi yeniden başlatılacak. Açık dosyalarını kaydettin mi?') { Restart-Computer -Force }
 })
 
-$window.Add_ContentRendered({ Start-Work -Silent { Update-UiState }; Start-Quiet { Update-SysInfo } })
+$window.Add_ContentRendered({
+    # Gizli PowerShell'den (yönetici izni / dil değiştirme) başlatılınca pencere diğerlerinin arkasında açılabiliyor: öne getir
+    $window.Topmost = $true; [void]$window.Activate(); $window.Topmost = $false; [void]$window.Focus()
+    # Dil değişimiyle açıldıysak eski pencereye "hazırım" de; o kapanır
+    if ($sync.LangHandoff) { try { $ev = New-Object Threading.EventWaitHandle($false, [Threading.EventResetMode]::ManualReset, 'Local\LicanyFPS_LangReady'); [void]$ev.Set(); $ev.Dispose() } catch { } }
+    Start-Work -Silent { Update-UiState }; Start-Quiet { Update-SysInfo }
+})
+
+# Dil değişimiyle açıldıysa: eski pencerenin konumunda ve sekmesinde aç (devir dosyası 1 dakikadan yeniyse)
+try {
+    if ((Test-Path -LiteralPath $LicanyHandoffFile) -and ((Get-Date) - (Get-Item -LiteralPath $LicanyHandoffFile).LastWriteTime).TotalSeconds -lt 60) {
+        $hp = ([IO.File]::ReadAllText($LicanyHandoffFile)).Split(';')
+        Remove-Item -LiteralPath $LicanyHandoffFile -Force -ErrorAction SilentlyContinue
+        $window.WindowStartupLocation = 'Manual'; $window.Left = [double]$hp[0]; $window.Top = [double]$hp[1]
+        if ($hp.Count -ge 3 -and $hp[2] -and $sync.Pages.ContainsKey($hp[2])) { $sync[$hp[2]].IsChecked = $true }
+        $sync.LangHandoff = $true
+    }
+} catch { }
 
 [void]$window.ShowDialog()
 
